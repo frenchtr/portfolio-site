@@ -24,10 +24,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # Enable Pages in Settings > Pages and select GitHub Actions as the source.
       - name: Configure Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
