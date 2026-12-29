@@ -1,7 +1,7 @@
 # How to sell Travis and design the site
 
 **Prepared:** December 29, 2026
-**Based on:** `portfolio-profile.md`, `fact-sheet.md`, `portfolio-review-and-suggestions.md`, and the Figma redesign.
+**Based on:** `portfolio-profile.md`, `fact-sheet.md`, and the Figma redesign.
 
 **Decisions from Travis (December 29, 2026):** Keep the current site styling (navy, pale mist blue, sky blue, coral, hand-drawn diagrams). Do not switch to the Figma palette. Use the current casual photo until a better one is ready. Replace the Running Rampant question note in the hero with the Super Duper Siege clip and "Shipped on Steam · 1,200+ downloads." Everything else in this plan is approved.
 
@@ -15,13 +15,11 @@ Keep the current line: "Technical producer for game teams." Keep the tagline: "I
 
 ### 2. Lead with the second act
 
-Most people applying for game jobs are 19–22 with school projects. Travis is 35. He spent almost 10 years keeping real systems running for the U.S. Navy and a defense contractor. He ran a helpdesk, wrote scripts that real workers used, and learned PowerShell on the job.
+Most people applying for game jobs are 19–22 with school projects. Travis spent almost 10 years keeping real systems running for the U.S. Navy and a defense contractor. He ran a helpdesk, wrote scripts that real workers used, and learned PowerShell on the job.
 
 That is the reason to trust him with a team. Sell it plainly:
 
 > "I spent a decade keeping technical systems running for real organizations. Then I went to game school to learn to build games with teams. Now I help game teams ship."
-
-The home years (2021–2023) belong in the same story, one calm line: he went home to care for his dad and be with family after almost 10 years overseas, then started DigiPen. It shows who he is and it explains the gap with no excuse.
 
 ### 3. Lead with results, not duties
 
@@ -48,7 +46,7 @@ For a small indie studio, that is the pitch: "One person who covers the pipeline
 
 ### 5. Use honesty as proof
 
-Say the real status of each project: demo shipped, release candidate reached, public release blocked. Do not use "3 shipped titles" without naming them. Do not mention co-founder or Juice Cube as current. This sounds trustworthy, and more than one hiring manager will notice.
+Say the real status of each project: demo shipped, release candidate reached, public release blocked. Do not use "3 shipped titles" without naming them. Do not imply Juice Cube is current. This sounds trustworthy, and more than one hiring manager will notice.
 
 ### 6. Let the values show once
 
@@ -60,8 +58,8 @@ No mission statement banner. It must read like the same person who teaches by sh
 
 ### 7. Small selling steps outside the site
 
-- Update LinkedIn: end date for Juice Cube (May–Sep 2026), remove "Co-Founder", and match the site's headline.
-- Ask Oliver Beebe and Gabriel Medina to make their recommendations specific. One quote each on the site is stronger than any word he writes about himself.
+- Keep LinkedIn's Juice Cube dates and headline matched to the site.
+- Ask teammates to make their recommendations specific. One quote each on the site is stronger than any word he writes about himself.
 - In outreach, the first two lines are the hero and the best number.
 - Keep the résumé and the site on the same facts from `fact-sheet.md`.
 
@@ -79,7 +77,7 @@ No mission statement banner. It must read like the same person who teaches by sh
 
 **1. Hero**
 
-- Put a real, casual photo of his face next to the name. A reviewer trusts a face more than a logo. Use the current photo (the one in the blue shirt and tie) until Travis has a better one.
+- Put a real, casual photo of his face next to the name. A reviewer trusts a face more than a logo. Use the current photo until Travis has a better one.
 - Headline: "Technical producer for game teams."
 - Line under it: "I help teams ship the right thing. I make the path from idea to release less painful. Before games, I spent 10+ years keeping technical systems running. Then I went to DigiPen to learn to build games with teams."
 - Small line: "Redmond, WA · Open to production and technical design roles."
@@ -114,7 +112,7 @@ Do not tell the Running Rampant story twice. The hero no longer uses it, so it a
 
 **5. About**
 
-- Photo, second-act story, home years, and one now line.
+- Photo, second-act story, and one now line.
 - Values line.
 - Human row: guitar, Dungeons and Dragons, Boots the bearded dragon. One line each; no jokes needed.
 - Tools list.
@@ -136,10 +134,8 @@ Use the same short shape for each: one-line pitch → clip or key image → fact
 
 ### Do not
 
-- Do not feature the sophomore detective game.
-- Do not write "co-founder" or a current Juice Cube role.
+- Do not imply a current Juice Cube role.
 - Do not use "passionate game developer" language.
-- Do not reuse "525% reduction".
 - Do not put Running Rampant first or call it shipped.
 
 ## The order of the home page

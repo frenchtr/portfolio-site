@@ -1,6 +1,6 @@
 # Stories from Travis — source material
 
-**Collected:** December 29, 2026, in the portfolio interview (rounds 1–6).
+**Collected:** December 29, 2026, in the portfolio interview.
 **For:** the portfolio site, the résumé, outreach, and interviews.
 
 These are the stories Travis told about his life and work, in his words where possible. Use them as sources. Check `fact-sheet.md` before you print any number or date.
@@ -20,40 +20,33 @@ He has known he wanted to make games since the 7th grade. IT and the Navy were "
 **Use for:** About section, the second-act story. Outreach intro.
 
 ### Service desk to "Scripting Guy"
-After the Navy, Travis worked service desk at GDIT for an enterprise NATO network. He taught himself PowerShell there and got into automation and scripting. He built a good relationship with the IT Systems team. Their manager hired him to be the resident "Scripting Guy".
+After the Navy, Travis worked service desk at GDIT. He taught himself PowerShell there and got into automation and scripting. He built a good relationship with the IT Systems team. Their manager hired him to be the resident "Scripting Guy".
 
 > "Anytime there was an automation ask, I was usually tasked with it, or at least asked for help."
 
 **Use for:** Proof of fast self-teaching. The Navy/GDIT line in About.
 
 ### The Active Directory tool
-At GDIT, fixing user accounts in Active Directory was a common, repeated job. Travis built a script with a graphical interface so Service Desk workers could do the data entry. The script checked the data against business rules. He used it extensively and was given time to develop it, but other priorities kept it from being finished to the point where it could be policy.
+At GDIT, fixing user accounts in Active Directory was a common, repeated job. Travis built a script with a graphical interface so Service Desk workers could do the data entry. The script checked the data against business rules. Do not claim it became policy.
 
-**Use for:** "More work" list, technical design proof. Do not claim it became policy.
+**Use for:** "More work" list, technical design proof.
 
 ### Navy years
 U.S. Navy, January 2011–December 2017. He did SATCOM, administration, networking, and helpdesk. He preferred the networking and server side. He made games on the side through school as well.
 
 **Use for:** About experience list.
 
-### The home years
-After GDIT ended (September 2021) and before DigiPen started (August 2023), Travis cared for his dad, who uses a wheelchair. He had been overseas for almost 10 years, so he also spent time at home with family.
-
-**Use for:** About section, one calm line. It explains the gap and shows who he is.
-
 ## How he works
 
 ### Learning to ship
-Travis struggled for a long time to ship games by himself. That is a big reason he went to school: to learn how to ship with a team. His solo projects usually went like this: pick a Unity package, build a game around it to learn how it works, then abandon it and move on. A big part of why he got into production was "to help teach myself how to finish shit". Now he works from a backlog so he stays rooted in what is actually needed.
+Travis went to school to learn how to ship games with a team. His solo projects usually went like this: pick a Unity package, build a game around it to learn how it works, then move on. A big part of why he got into production was to learn how to finish. Now he works from a backlog so he stays rooted in what is actually needed.
 
 **Use for:** The "Ship the Right Thing" story. Interviews.
 
 ### Taking the producer role
-He was producer on Color Clash first, then on the sophomore detective game, RAPID DESCENT, and Running Rampant. On the last two he chose it up front and on purpose. He likes to start by getting the team aligned and making sure everyone is trying to achieve compatible things.
+He was producer on Color Clash first, then on RAPID DESCENT and Running Rampant. On the last two he chose it up front and on purpose. He likes to start by getting the team aligned and making sure everyone is trying to achieve compatible things.
 
-> "So far I haven't worked on any team who has had a better producer than myself. It seems like when I don't do it, we suffer, which is why I end up doing it so much."
-
-Production is the most draining role for him. Tech work is what "lights up my brain".
+> "I like to start by getting the team aligned on goals that work together."
 
 **Use for:** The producer story, "How I work".
 
@@ -62,10 +55,10 @@ Travis explores the problem domain instead of jumping to solutions. He asks "Why
 
 **Use for:** "How I work" (Start from the why).
 
-### Service and the older student
-Travis is 35 and goes to school with people in their 18–20s. Most have no leadership experience, and almost none know how to produce a team. He calls this "a bit of an unfair advantage", and adds: "It's not their fault - they're just young." He says he is good at playing support, teaching others, and aligning the team. Service is a huge value of his.
+### Service
+Travis says he is good at playing support, teaching others, aligning the team, removing blockers, and managing dependencies. Service is a huge value of his.
 
-**Use for:** About section, interviews. Use it gently; do not make it sound like a complaint about younger students.
+**Use for:** About section, interviews.
 
 ### Values
 > "I believe in a kinder, more curious world filled with people who constantly seek better ways to serve each other."
@@ -95,10 +88,8 @@ They kept a two-week release cadence and picked a theme for each release.
 
 **Use for:** Super Duper Siege feature, "How I work" (Ship the right thing).
 
-### Running Rampant: the "Get a job" whiteboard
-The theme of Running Rampant was why the team was there: to get jobs. They had specific skills and bullets they wanted. Travis worked hard to say this every day. A whiteboard in the team space listed their goals.
-
-They had a milestone goal and a sprint goal, and both aligned to the shared project goal: "Get a job".
+### Running Rampant: the shared-goal whiteboard
+The team listed its goals on a whiteboard in the team space: a milestone goal and a sprint goal, both aligned to a shared project goal. Travis worked hard to repeat that goal every day.
 
 **Use for:** Running Rampant case study, About.
 
@@ -112,13 +103,13 @@ The coders had different opinions on code style. They held a short session in fr
 
 **Use for:** A story about how he gets a team to agree. Interviews and "How I work".
 
-### Teaching: Oliver and Midas
-Travis teaches by shoulder surfing and with whiteboard diagrams. He taught his friend Oliver what a state machine is and why it is useful. Oliver then used it to build his character controller. In Super Duper Siege, he helped Midas build the status effects system. They walked through the architecture, stepped back to explore the problem domain, and explored options together. Midas owned the system and chose what he thought was best.
+### Teaching: state machines and status effects
+Travis teaches by shoulder surfing and with whiteboard diagrams. He taught a teammate what a state machine is and why it is useful; that teammate then used it to build his character controller. In Super Duper Siege, he helped another teammate build the status effects system. They walked through the architecture, stepped back to explore the problem domain, and explored options together. That teammate owned the system and chose what he thought was best.
 
 **Use for:** "How I work" (Serve the team), About, interviews.
 
 ### Gallivant: the item creator tool
-An all-in-one tool where you could see everything you needed on one screen. Cole, the Systems Designer, used it most, but it was made for anyone who creates content. Item creation went from about 5 minutes to under 1 minute, with checks that caught mistakes early. Travis names it among his proudest work.
+An all-in-one tool where you could see everything you needed on one screen. The Systems Designer used it most, but it was made for anyone who creates content. Item creation went from about 5 minutes to under 1 minute, with checks that caught mistakes early. Travis names it among his proudest work.
 
 **Use for:** Tools section, "More work", "How I work".
 
@@ -144,18 +135,11 @@ Travis created the pathfinding system. He also built the "Horse Sense" particle 
 
 ## The dream path
 
-1. A small indie studio.
-2. A larger studio, with an indie business on the side.
-3. A games-adjacent job that lets him build the business on the side.
-4. A non-games job with the money and time to pursue the business.
+Travis is open to both Production and Technical Design roles, as long as he gets to stay in Unity.
 
-He is open to both Production and Technical Design roles, as long as he gets to stay in Unity.
-
-**Use for:** Availability line, interviews. Do not print the whole ladder on the site; use "Open to production and technical design roles, in Unity."
+**Use for:** Availability line, interviews. Use "Open to production and technical design roles, in Unity."
 
 ## Do not use these stories
 
-- **The sophomore detective game.** He calls it "a train wreck" and would rather not draw attention to it. Keep it off the site and résumé.
-- **Co-founder or current Juice Cube.** Not true any more. See `docs/adr/0001-remove-juice-cube-claims.md`.
 - **"3 shipped titles."** Running Rampant counts on a technicality. Name each project with its real status.
 - **Overselling unfinished work.** Running Rampant's public release is blocked by Google.

@@ -19,7 +19,7 @@ A developer who works across all parts of game development and likes every part.
 _Avoid_: "full-stack", "jack of all trades"
 
 **Producer (role)**:
-The team role that owns the process so the team can ship. Travis takes this role when a team lacks strong leadership. He first took it on Color Clash, then on a 5-person sophomore detective game (where he was also narrative designer and gameplay programmer; he prefers not to feature it), RAPID DESCENT, and Running Rampant. On the last two he chose it up front, on purpose. He starts by getting the team aligned on goals that work together. He says teams suffer when he does not take it. On teams where he produces, he spends about 90% of his time on production and about 10% on technical and narrative work. He finds it the most draining of his roles.
+The team role that owns the process so the team can ship. Travis takes this role when a team lacks strong leadership. He first took it on Color Clash, then on RAPID DESCENT and Running Rampant. On the last two he chose it up front, on purpose. He starts by getting the team aligned on goals that work together. On teams where he produces, he spends about 90% of his time on production and about 10% on technical and narrative work.
 _Avoid_: "manager", "project manager"
 
 **Architecture-minded developer**:
@@ -27,26 +27,26 @@ A developer who treats software like a set of Lego bricks: clear parts that are 
 _Avoid_: "algorithm person", "optimization coder"
 
 **The Scripting Guy**:
-The name Travis earned at GDIT. He taught himself PowerShell there and became the person people asked for automation. One common job was fixing user accounts in Active Directory, so he built a script with a graphical interface: Service Desk workers entered the data, and the script checked it against business rules. He used it extensively and was given some time to build it, but other priorities kept it from being finished to the point where it could be part of policy. The same drive now shows in his CI/CD pipelines and Unity tools.
+The name Travis earned at GDIT. He taught himself PowerShell there and became the person people asked for automation. One common job was fixing user accounts in Active Directory, so he built a script with a graphical interface: Service Desk workers entered the data, and the script checked it against business rules. The same drive now shows in his CI/CD pipelines and Unity tools.
 
 **The whiteboard (Running Rampant)**:
-The whiteboard in the Running Rampant team space that listed the team's goals: a milestone goal and a sprint goal, both aligned to the shared project goal "Get a job" (the skills and résumé bullets each person wanted to earn). It reminded everyone daily why the project existed.
+The whiteboard in the Running Rampant team space that listed the team's goals: a milestone goal and a sprint goal, both aligned to a shared project goal. It reminded everyone daily why the project existed.
 _Avoid_: "mission statement", "vision board"
 
 **Lean Startup loop**:
 Travis's use of "The Lean Startup" in practice: run an experiment, collect data, learn, then decide what to build next. Running Rampant is built around this loop. The team chose telemetry over sloped terrain so the data could guide the next feature. The data-to-decision half is planned for spring 2027; the team ran out of time for data analysis in fall 2026.
 
 **Package projects**:
-Travis's solo learning projects. He picks a Unity package, builds a small game around it to learn how it works, and then usually drops it. He says he struggled to ship alone, so he went back to school and took on production work to learn how to finish.
+Travis's solo learning projects. He picks a Unity package, builds a small game around it to learn how it works, and then usually drops it. He went back to school and took on production work to learn how to finish with a team.
 
 **Backlog anchor**:
-The habit Travis uses to stop over-polishing code: work from a backlog so each task stays tied to what the game needs. It is his answer to his "pretty code" weakness.
+The habit Travis uses to stop over-polishing code: work from a backlog so each task stays tied to what the game needs.
 
 **All-in-one tool**:
 A tool Travis builds that puts everything the user needs on one screen. Example: the Gallivant item creator. A Systems Designer used it most, but it was made for anyone who creates content.
 
 **Shoulder surfing**:
-Travis's main way of teaching: working next to someone, or drawing on a whiteboard and talking it through. He taught Oliver what a state machine is; Oliver then built his character controller with one. He walked Midas through the problem domain and architecture for Super Duper Siege's status effects system, then let Midas own the system and pick the design.
+Travis's main way of teaching: working next to someone, or drawing on a whiteboard and talking it through. He taught a teammate what a state machine is; that teammate then built his character controller with one. He walked another teammate through the problem domain and architecture for Super Duper Siege's status effects system, then let that teammate own the system and pick the design.
 _Avoid_: "mentoring program", "training session"
 
 **Scope gap**:
@@ -56,10 +56,10 @@ When one part of production falls far behind another. On RAPID DESCENT, art coul
 A regular schedule of releases and playtests, planned 1–2 weeks ahead and tied to shared goals. On Super Duper Siege the team had no cadence and worked on whatever they felt like. Travis proposed a regular cadence and more intentional planning. The team agreed and kept to it; it made releases consistent and gave the team direction. The cadence was two weeks, and each release had a theme that work stayed aligned with.
 
 **Service**:
-A core value of Travis's. He says he is good at playing support, teaching others, aligning the team, removing blockers, and managing dependencies. He calls his age (35) and work experience an unfair advantage over classmates in their late teens and early 20s, who have not led teams yet. He does not blame them for it.
+A core value of Travis's. He says he is good at playing support, teaching others, aligning the team, removing blockers, and managing dependencies.
 
 **Dream path**:
-Travis's career order of preference. First, a small indie studio. Second, a larger studio plus an indie business on the side. Third, a games-adjacent job that pays the bills while he builds the business. Fourth, a non-games job that gives him the money and time for the business. He likes technical work (coding, automation, pipelines) but has more real experience in production. He is open to Production and Technical Design roles, as long as the work stays in Unity.
+Travis likes technical work (coding, automation, pipelines) but has more real experience in production. He is open to Production and Technical Design roles, as long as the work stays in Unity.
 
 **First game**:
 A small top-down army shooter Travis made for his brother and himself to play side by side on one keyboard. It was split screen, and the audio was terrible. Travis calls it one of his fondest memories: he made something for someone else to enjoy with him.
@@ -78,9 +78,6 @@ The lesson Travis takes from Running Rampant. Watch for burnout. Match his own e
 
 **Game taste**:
 Turn-based games, sandbox games, and RPGs, with some action games. Favorites: Baldur's Gate 3, Divinity: Original Sin 2, Slay the Spire 2, Hades, and League of Legends. The dream game to work on is a fantasy RPG, ideally in the tactics, dungeon crawler, or roguelite genres.
-
-**Home years**:
-The time between GDIT and DigiPen (September 2021–August 2023). Travis cared for his dad, who uses a wheelchair, and spent time at home with family after almost 10 years overseas.
 
 **Horse Sense**:
 The particle trail Travis built for Horse Riding Classic. It helped players find apples scattered through the game. He also built the game's pathfinding system.

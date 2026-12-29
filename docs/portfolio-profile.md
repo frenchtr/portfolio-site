@@ -1,7 +1,7 @@
 # Travis French — profile for portfolio design
 
 **Prepared:** December 29, 2026
-**Source:** Interview with Travis (grilling rounds 1–6), `fact-sheet.md`, `GLOSSARY.md`, `docs/adr/0001-remove-juice-cube-claims.md`.
+**Source:** Interview with Travis, `fact-sheet.md`, and `glossary.md`.
 
 This is the shared picture of Travis and his work. Use it to guide the design of the portfolio site. It is not the site copy.
 
@@ -13,13 +13,13 @@ A technical producer and technical designer for game teams, who helps teams ship
 
 - He has wanted to make games since 7th grade.
 - IT and the Navy were "a path of survival". He liked the technical work, but wanted to be "more proactive and less reactive".
-- He struggled to ship alone. That led him to DigiPen to learn to build games with teams.
+- That led him to DigiPen to learn to build games with teams.
 - He values Service: serving the people on his team so they can ship.
 
 ## What he is good at
 
-- **Production:** He takes the producer role when a team lacks strong leadership. He starts by getting the team aligned on goals that work together. It is the most draining role for him.
-- **Technical design and architecture:** Software architecture, tools, and automation. He dislikes low-level byte optimization. He names "pretty code" as a weakness.
+- **Production:** He takes the producer role when a team lacks strong leadership. He starts by getting the team aligned on goals that work together.
+- **Technical design and architecture:** Software architecture, tools, and automation. He is drawn to Domain-Driven Design.
 - **Teaching:** Shoulder surfing, whiteboards, and pairing. Examples: a teammate's state machine, the character controller, and status effects in Super Duper Siege.
 - **Fast self-teaching:** He learned PowerShell on the job at GDIT and became the resident "Scripting Guy".
 - **Process design:** Release cadence, build automation, Jira workflows, and Definition of Done.
@@ -27,7 +27,7 @@ A technical producer and technical designer for game teams, who helps teams ship
 ## How he thinks
 
 - **Ship the Right Thing:** Shipping comes first, but only the right thing.
-- **Why-first:** Start from the reason. Lean Startup loop and data, not guesses. The Running Rampant whiteboard asked why the team was there: to get jobs.
+- **Why-first:** Start from the reason. Lean Startup loop and data, not guesses. The Running Rampant whiteboard asked why the team was there.
 - **Let's build it and see:** On SuDS, the team built a thing and learned from players. The data analysis loop is planned for spring 2027.
 - **Compatible effort:** Pick teammates carefully. They must want similar things and put in similar effort.
 - **Be decisive and accountable.**
@@ -52,16 +52,12 @@ A technical producer and technical designer for game teams, who helps teams ship
 ## Life and outside games
 
 - Based in Redmond, WA.
-- Between GDIT and DigiPen (2021–2023): caregiver for his dad, who uses a wheelchair, and time at home with family after almost 10 years overseas.
 - Guitar, Dungeons and Dragons, and a bearded dragon named Boots.
 - Game taste: turn-based games, sandbox games, RPGs. Favorites: Baldur's Gate 3, Divinity: Original Sin 2, Slay the Spire 2, Hades, League of Legends.
 - Dream game: a fantasy RPG (tactics, dungeon crawler, or roguelite).
-- Dream path: a small indie studio first. Then a larger studio with an indie business on the side.
 
 ## What to avoid
 
-- No co-founder claim and no current Juice Cube role.
+- Do not imply a current Juice Cube role.
 - Do not oversell unfinished work: Running Rampant's public release is blocked, and "3 shipped titles" rests on a technicality.
 - No vague "passionate game developer" language.
-- Do not feature the sophomore detective game.
-- Do not reuse the "525% reduction" claim.
