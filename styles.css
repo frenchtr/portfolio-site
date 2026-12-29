@@ -310,11 +310,13 @@ p:last-child {
   flex: none;
 }
 
+.btn-primary,
 .btn-lime {
   background: var(--sky);
   color: var(--ink);
 }
 
+.btn-primary:hover,
 .btn-lime:hover {
   background: var(--sky-2);
 }
