@@ -97,6 +97,7 @@ Use these claims on the site, résumé, LinkedIn, and any project page. If a fac
 - `work/super-duper-siege.html`
 - `work/rapid-descent.html`
 - `work/running-rampant.html`
-- `assets/travis-french-resume.pdf` (generated from `tools/make_resume.py`; `resume.html` is a matching web version)
+- `assets/travis-french-resume.pdf` (provided by Travis; the download on the site)
+- `assets/travis-french-resume.docx` (the editable Word source of the PDF)
 
 The original `old-resume.pdf` was left unchanged as a source file.
