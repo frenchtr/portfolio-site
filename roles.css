@@ -1,0 +1,176 @@
+/* Role pages and the role page list on the home page. */
+
+/* Plain role list: one row per role page. */
+
+.role-pages {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.role-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.role-list li {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.7fr) minmax(240px, 1.5fr) auto;
+  gap: 10px 28px;
+  align-items: baseline;
+  padding: 18px 4px;
+  border-bottom: 1px solid var(--line);
+}
+
+.role-list strong {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.role-list-desc {
+  color: #33485c;
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+
+.role-list .text-link {
+  font-size: 0.88rem;
+  justify-self: start;
+}
+
+/* Hero image card, used on the Technical Producer page. */
+
+.hero-clip-card > img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  background: var(--ink);
+}
+
+/* Result card, used as a feature visual on the Technical Designer page. */
+
+.stat-card {
+  margin: 0;
+  padding: 24px 26px 20px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: 0 24px 50px rgba(18, 38, 58, 0.1);
+  transform: rotate(1.2deg);
+}
+
+.stat-card .stat-label {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+
+.stat-row strong {
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.stat-row span {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+
+.stat-card figcaption {
+  padding-top: 12px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* Systems grid on the Unity Developer page. */
+
+.work-block {
+  margin-bottom: clamp(44px, 7vw, 76px);
+}
+
+.block-head {
+  margin-bottom: 24px;
+}
+
+.block-head .eyebrow {
+  margin-bottom: 10px;
+}
+
+.block-head h3 {
+  font-size: clamp(1.5rem, 2.4vw, 1.95rem);
+}
+
+.system-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.system-card {
+  padding: 24px 26px 26px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--ink);
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.system-project {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.system-card h3 {
+  font-family: var(--sans);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+
+.system-card p {
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 820px) {
+  .role-list li {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .system-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .stat-card {
+    transform: none;
+  }
+}
