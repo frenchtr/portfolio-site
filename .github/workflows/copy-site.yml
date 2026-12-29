@@ -1,0 +1,34 @@
+name: Copy site files from preview
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  copy:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download site files
+        run: |
+          set -e
+          base="https://travis-portfolio-site-1lcve1-preview.freebuff.site"
+          for f in \
+            index.html resume.html styles.css script.js \
+            work/rapid-descent.html work/running-rampant.html work/super-duper-siege.html \
+            assets/favicon.svg assets/rapid-descent.png assets/sds-clip.mp4 assets/sds-screen-1.jpg assets/sds-screen-2.jpg assets/travis.jpg assets/travis-french-resume.pdf \
+            tools/make_resume.py; do
+            mkdir -p "$(dirname "$f")"
+            curl -fsSL --retry 3 "$base/$f" -o "$f"
+          done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add portfolio site files"
+          git push
