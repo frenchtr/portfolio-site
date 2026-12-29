@@ -147,9 +147,7 @@ story.append(
         "<b>Technical Producer and certified Scrum Master</b> with a shipped Steam demo "
         "(1,200+ downloads) and more than 10 years of technical problem-solving experience. "
         "I lead cross-functional teams of 3–15, set up production processes, build automation "
-        "pipelines, and help teams decide what to ship. Before games, I spent more than 10 years "
-        "in IT and network administration, including the U.S. Navy and General Dynamics "
-        "Information Technology.",
+        "pipelines, and help teams decide what to ship.",
         summary_style,
     )
 )
@@ -187,14 +185,13 @@ story.append(
     job(
         "Senior Technical Designer",
         "Juice Cube · Super Duper Siege",
-        "2026–Present",
+        "May–Sep 2026",
         "7-person team, 4 disciplines · Indie project · Unity · Windows and Mac",
         [
             "Shipped demo on Steam in September 2026; 1,200+ downloads. Full release planned for Q1 2027.",
             "Owned release strategy and automation pipelines for Steam on Windows and Mac, supporting development, test, and production environments.",
             "Owned Unity Analytics strategy, integration, data management, and reporting, plus the team’s Unity Cloud Services.",
-            "Implemented player-facing gameplay features, triaged and fixed bugs, and supported content development.",
-            "Built tools for design, engineering, and art to visualize work and iterate faster. Coached teammates on production, coding, and architecture practices.",
+            "Implemented player-facing gameplay features, triaged bugs, and built tools for design, engineering, and art to iterate faster. Coached teammates on production, coding, and architecture practices.",
         ],
     )
 )
@@ -221,8 +218,7 @@ story.append(
         "Feb 2026",
         "7-person team · Indie project · Unity · Windows",
         [
-            "Shipped title on Steam; 2,000+ copies sold and 98% positive reviews (December 2026).",
-            "Developed player-facing gameplay features and supported content development.",
+            "Shipped title on Steam; 2,000+ copies sold and 98% positive reviews (December 2026). Built the pathfinding system and the “Horse Sense” particle trail that helped players find apples.",
         ],
     )
 )
@@ -238,7 +234,7 @@ story.append(
             "Wrote and maintained a Unity build script that cut weekly builds from about 30 minutes to about 5. It also collected art for portfolios, Jira cards, build notes, and dev logs.",
             "Configured custom Jira workflows and Definition of Done standards across engineering, art, and design. Reported weekly to stakeholders.",
             "Implemented late-game narrative sequences and built supporting audio tools.",
-            "Facilitated scope negotiations and bi-weekly retrospectives. Delegated ownership to feature leads and coached junior teammates.",
+            "Facilitated scope negotiations and retrospectives. When art fell behind design, I raised it, design cut scope, and the deadline held. Delegated ownership to feature leads and coached junior teammates.",
         ],
     )
 )
@@ -246,9 +242,10 @@ story.append(
 story += section("PRIOR EXPERIENCE")
 story.append(
     Paragraph(
-        "<b>IT and network administration · U.S. Navy</b> and <b>General Dynamics Information "
-        "Technology</b> — more than 10 years in technical operations, including building tools, "
-        "untangling processes, and solving operational problems in large organizations.",
+        "<b>IT and network administration · U.S. Navy (Jan 2011–Dec 2017)</b> and <b>General "
+        "Dynamics Information Technology (Mar 2018–Sep 2021)</b> — more than 10 years in technical "
+        "operations: building tools, untangling processes, and solving operational problems. "
+        "Learned PowerShell on the job and became the resident “Scripting Guy”.",
         ParagraphStyle("prior", parent=summary_style, fontSize=8.7, leading=11.2, spaceAfter=0),
     )
 )
@@ -275,7 +272,7 @@ right = []
 right += section("EDUCATION AND CERTIFICATION", width=WIDTH * 0.415 - 12)
 right.append(
     Paragraph(
-        "<b>B.A. in Game Design</b> · DigiPen Institute of Technology<br/>Expected graduation: 2028",
+        "<b>B.A. in Game Design</b> · DigiPen Institute of Technology<br/>Expected graduation: December 2027",
         small_style,
     )
 )
