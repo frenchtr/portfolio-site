@@ -80,7 +80,7 @@ No mission statement banner. It must read like the same person who teaches by sh
 - Put a real, casual photo of his face next to the name. A reviewer trusts a face more than a logo. Use the current photo until Travis has a better one.
 - Headline: "Technical producer for game teams."
 - Line under it: "I help teams ship the right thing. I make the path from idea to release less painful. Before games, I spent 10+ years keeping technical systems running. Then I went to DigiPen to learn to build games with teams."
-- Small line: "Redmond, WA · Open to production and technical design roles."
+- Small line: "Bothell, WA · Open to production and technical design roles."
 - Replace the right-hand card. Today it shows the Running Rampant question. Show the shipped thing: the Super Duper Siege clip with "Shipped on Steam · 1,200+ downloads."
 
 **2. A row of four facts**

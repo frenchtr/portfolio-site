@@ -51,7 +51,7 @@ A technical producer and technical designer for game teams, who helps teams ship
 
 ## Life and outside games
 
-- Based in Redmond, WA.
+- Based in Bothell, WA.
 - Guitar, Dungeons and Dragons, and a bearded dragon named Boots.
 - Game taste: turn-based games, sandbox games, RPGs. Favorites: Baldur's Gate 3, Divinity: Original Sin 2, Slay the Spire 2, Hades, League of Legends.
 - Dream game: a fantasy RPG (tactics, dungeon crawler, or roguelite).

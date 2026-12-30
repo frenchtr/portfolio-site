@@ -59,7 +59,7 @@ A regular schedule of releases and playtests, planned 1–2 weeks ahead and tied
 A core value of Travis's. He says he is good at playing support, teaching others, aligning the team, removing blockers, and managing dependencies.
 
 **Dream path**:
-Travis likes technical work (coding, automation, pipelines) but has more real experience in production. He is open to Production and Technical Design roles, as long as the work stays in Unity.
+Travis likes technical work (coding, automation, pipelines) but has more real experience in production. He is open to Production, Technical Design, and DevEx roles, as long as the work stays in Unity.
 
 **First game**:
 A small top-down army shooter Travis made for his brother and himself to play side by side on one keyboard. It was split screen, and the audio was terrible. Travis calls it one of his fondest memories: he made something for someone else to enjoy with him.
