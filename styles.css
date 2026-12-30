@@ -460,42 +460,37 @@ p:last-child {
   position: absolute;
   width: min(390px, 92%);
   aspect-ratio: 1;
-  border-radius: 46% 54% 43% 57% / 55% 44% 56% 45%;
-  background: var(--sky);
-  transform: rotate(-7deg);
-  opacity: 0.95;
-}
-
-.hero-blob::after {
-  content: '';
-  position: absolute;
-  inset: -24px;
-  border: 1px dashed rgba(126, 190, 245, 0.45);
   border-radius: 50%;
+  background: var(--sky);
+  opacity: 0.95;
 }
 
 .portrait-card {
   position: relative;
-  width: min(290px, 78%);
+  width: min(400px, 100%);
+  aspect-ratio: 1;
   margin: 0;
   background: var(--page);
-  padding: 10px 10px 0;
-  border-radius: 150px 150px 20px 20px;
+  padding: 10px;
+  border-radius: 50%;
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.32);
   transform: rotate(2.5deg);
 }
 
 .portrait-card img {
+  display: block;
   width: 100%;
-  aspect-ratio: 4 / 4.35;
+  height: 100%;
+  aspect-ratio: 1;
   object-fit: cover;
-  object-position: center 22%;
-  border-radius: 140px 140px 12px 12px;
+  object-position: center;
+  border-radius: 50%;
   filter: saturate(0.88) contrast(1.02);
 }
 
 .portrait-tag {
-  display: flex;
+  display: none;
+  align-items: center;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
@@ -2364,7 +2359,7 @@ p:last-child {
   }
 
   .portrait-card {
-    width: 250px;
+    width: min(320px, 100%);
   }
 
   .note-card {
