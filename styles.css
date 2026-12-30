@@ -567,6 +567,8 @@ p:last-child {
 }
 
 .proof-item {
+  display: flex;
+  flex-direction: column;
   padding: 28px 26px 30px;
   border-left: 1px solid rgba(18, 38, 58, 0.16);
 }
@@ -585,7 +587,8 @@ p:last-child {
 
 .proof-item span {
   display: block;
-  margin-top: 9px;
+  margin-top: auto;
+  padding-top: 9px;
   max-width: 21ch;
   font-size: 0.84rem;
   line-height: 1.45;
