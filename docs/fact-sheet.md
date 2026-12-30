@@ -13,7 +13,7 @@ Use these claims on the site, résumé, LinkedIn, and any project page. If a fac
 | Education | B.A. in Game Design, DigiPen Institute of Technology, August 2023–December 2027. | Travis, December 2026. | Use December 2027 as the expected graduation date. |
 | Certification | Professional Scrum Master I (PSM I), Scrum.org, 2021. | Old résumé. | |
 | Background | More than 10 years in IT, network administration, and technical operations. U.S. Navy, January 2011–December 2017 (IT network administrator, then IT systems administrator). General Dynamics Information Technology, March 2018–September 2021 (IT Systems Administrator, then Sr. IT Systems Administrator). | Travis, December 2026; old résumé summary. | |
-| Location and availability | Based in Redmond, WA. Open to Production and Technical Design roles, in Unity. | Travis, December 2026. | |
+| Location and availability | Based in Bothell, WA. Open to Production, Technical Design, and DevEx roles, in Unity. | Travis, December 2026. | |
 | Shipped titles count | Three: Super Duper Siege demo, Horse Riding Classic, Running Rampant. | Travis, December 2026. | Running Rampant's public release is still blocked. Prefer "two public releases" or name each title with its status. Do not use "3 shipped titles" without context. |
 | Outside games | Plays guitar, plays Dungeons and Dragons, and has a bearded dragon named Boots. | Travis, December 2026. | |
 | Values | "I believe in a kinder, more curious world filled with people who constantly seek better ways to serve each other." | Travis, December 2026. | |
