@@ -775,7 +775,7 @@ p:last-child {
   line-height: 1.35;
 }
 
-.result-box {
+.key-contribution {
   padding: 16px 18px 17px;
   margin-bottom: 22px;
   border-left: 4px solid var(--coral);
@@ -783,7 +783,7 @@ p:last-child {
   background: var(--surface);
 }
 
-.result-box .label,
+.key-contribution .label,
 .decision-result .label,
 .case-result .label {
   display: block;
@@ -795,7 +795,7 @@ p:last-child {
   color: #b0451f;
 }
 
-.result-box p {
+.key-contribution p {
   font-size: 0.94rem;
   font-weight: 500;
   line-height: 1.5;
@@ -1500,7 +1500,7 @@ p:last-child {
 
 .case-facts-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .case-fact {
@@ -1508,7 +1508,11 @@ p:last-child {
   border-left: 1px solid var(--line);
 }
 
-.case-fact:last-child {
+.case-fact:nth-child(-n+3) {
+  border-bottom: 1px solid var(--line);
+}
+
+.case-fact:nth-child(3n) {
   border-right: 1px solid var(--line);
 }
 
@@ -2238,13 +2242,20 @@ p:last-child {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .case-fact:nth-child(1),
-  .case-fact:nth-child(2) {
+  .case-fact:nth-child(odd) {
+    border-right: 0;
+  }
+
+  .case-fact:nth-child(even) {
+    border-right: 1px solid var(--line);
+  }
+
+  .case-fact:nth-child(-n+4) {
     border-bottom: 1px solid var(--line);
   }
 
-  .case-fact:nth-child(2) {
-    border-right: 1px solid var(--line);
+  .case-fact:last-child {
+    border-bottom: 0;
   }
 }
 
