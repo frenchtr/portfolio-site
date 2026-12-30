@@ -16,7 +16,7 @@
 
 .role-list li {
   display: grid;
-  grid-template-columns: minmax(180px, 0.7fr) minmax(240px, 1.5fr) auto;
+  grid-template-columns: minmax(180px, 0.7fr) minmax(240px, 1.5fr) minmax(260px, 0.7fr);
   gap: 10px 28px;
   align-items: baseline;
   padding: 18px 4px;
@@ -37,7 +37,8 @@
 
 .role-list .text-link {
   font-size: 0.88rem;
-  justify-self: start;
+  justify-self: end;
+  white-space: nowrap;
 }
 
 /* Hero image card, used on the Technical Producer page. */
@@ -101,7 +102,7 @@
   color: var(--muted);
 }
 
-/* Systems grid on the Unity Developer page. */
+/* Systems grid on role pages. */
 
 .work-block {
   margin-bottom: clamp(44px, 7vw, 76px);
