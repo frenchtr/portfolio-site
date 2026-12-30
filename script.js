@@ -33,6 +33,8 @@
     const button = shell.querySelector('.clip-toggle');
     if (!video || !button) return;
 
+    video.loop = true;
+
     const updateLabel = () => {
       button.textContent = video.paused ? 'Play clip' : 'Pause clip';
       button.setAttribute('aria-pressed', String(!video.paused));

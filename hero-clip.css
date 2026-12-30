@@ -1,4 +1,4 @@
-/* Hero clip card: Super Duper Siege demo clip next to the portrait. */
+/* Hero clip cards: game clips that sit below the portrait. */
 
 .hero-clip-card {
   position: absolute;
@@ -12,6 +12,25 @@
   color: var(--ink);
   box-shadow: 0 18px 32px rgba(0, 0, 0, 0.28);
   transform: rotate(-3deg);
+}
+
+/* Home page: two smaller cards, one on each lower corner of the portrait. */
+.hero-clip-card--sds,
+.hero-clip-card--hrc {
+  z-index: 1;
+  width: min(202px, 53%);
+}
+
+.hero-clip-card--sds {
+  right: -8px;
+  bottom: -22px;
+}
+
+.hero-clip-card--hrc {
+  left: -14px;
+  right: auto;
+  bottom: -14px;
+  transform: rotate(2.5deg);
 }
 
 .hero-clip-card video {
@@ -36,8 +55,33 @@
 }
 
 .hero-clip-card .clip-toggle {
+  flex: none;
   min-height: 30px;
   padding: 3px 10px;
+  white-space: nowrap;
+}
+
+.hero-clip-card--sds .media-bar,
+.hero-clip-card--hrc .media-bar {
+  gap: 4px 6px;
+}
+
+.hero-clip-card--sds .hero-clip-caption,
+.hero-clip-card--hrc .hero-clip-caption {
+  font-size: 0.84rem;
+}
+
+.hero-clip-card--sds .media-tag,
+.hero-clip-card--hrc .media-tag {
+  font-size: 0.52rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.hero-clip-card--sds .clip-toggle,
+.hero-clip-card--hrc .clip-toggle {
+  padding: 3px 8px;
+  font-size: 0.7rem;
 }
 
 @media (max-width: 640px) {
@@ -47,11 +91,47 @@
     width: 204px;
   }
 
+  .hero-clip-card--sds,
+  .hero-clip-card--hrc {
+    width: min(165px, 48%);
+  }
+
+  .hero-clip-card--sds {
+    right: -4px;
+    bottom: -16px;
+  }
+
+  .hero-clip-card--hrc {
+    left: -4px;
+    bottom: -10px;
+  }
+
   .hero-clip-caption {
     font-size: 0.82rem;
   }
 
   .hero-clip-card .media-tag {
     font-size: 0.6rem;
+  }
+
+  .hero-clip-card--sds .hero-clip-caption,
+  .hero-clip-card--hrc .hero-clip-caption {
+    font-size: 0.72rem;
+  }
+
+  .hero-clip-card--sds .media-bar,
+  .hero-clip-card--hrc .media-bar {
+    flex-wrap: wrap;
+  }
+
+  .hero-clip-card--sds .media-tag,
+  .hero-clip-card--hrc .media-tag {
+    font-size: 0.46rem;
+  }
+
+  .hero-clip-card--sds .clip-toggle,
+  .hero-clip-card--hrc .clip-toggle {
+    padding: 2px 6px;
+    font-size: 0.62rem;
   }
 }

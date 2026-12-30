@@ -79,8 +79,9 @@ Use these claims on the site, résumé, LinkedIn, and any project page. If a fac
 
 - **Portrait:** `assets/travis.jpg` (460×460). Replace it with a higher-resolution, current photo when available.
 - **Super Duper Siege clip:** `assets/sds-clip.mp4` is the first 18 seconds of the official demo release trailer, with no audio. Source: Steam demo page.
+- **Horse Riding Classic clip:** `assets/hrc-clip.mp4` is 18 seconds (0:12–0:30) of the official Steam gameplay trailer, with no audio. Source: Steam page. Poster: `assets/hrc-poster.jpg`.
 - **Super Duper Siege screenshots:** `assets/sds-screen-1.jpg` and `sds-screen-2.jpg` are from the Steam demo page.
-- **RAPID DESCENT image:** `assets/rapid-descent.png` is the project key art.
+- **RAPID DESCENT clip:** `assets/rapid-descent-clip.mp4` is 18 seconds (0:30–0:48) of the RAPID DESCENT trailer, with no audio. Poster: `assets/rapid-descent-poster.jpg`.
 - **Diagrams:** The release path, analytics loop, Jira workflow, build demo, narrative handoff, rolling-wave map, and decision map are labeled as diagrams or illustrative demos. They are not real screenshots. Replace them with real tool screenshots or a screen recording when you have them.
 
 ## Files that use these claims
