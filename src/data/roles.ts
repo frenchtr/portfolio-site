@@ -8,20 +8,20 @@ export interface RoleListItem {
 export const roles = {
   production: {
     name: 'Production',
-    description: 'Planning, risk management & leadership.',
+    description: 'For teams that need a producer. Shows 15 people on time.',
     href: 'production.html',
-    linkText: 'View my production experience ',
+    linkText: 'See production work',
   },
   technicalDesign: {
     name: 'Technical Design',
-    description: 'Gameplay systems, pipelines & tools.',
+    description: 'For teams that need systems and tools. Shows a shipped game.',
     href: 'technical-design.html',
-    linkText: 'View my tech design experience',
+    linkText: 'See Technical Design work',
   },
   devex: {
     name: 'DevEx',
-    description: 'Automation, process improvement, and developer enablement.',
+    description: 'For teams that need tools and pipelines. Shows 30 → 5 min builds.',
     href: 'devex.html',
-    linkText: 'View my DevEx experience',
+    linkText: 'See DevEx work',
   },
 } satisfies Record<string, RoleListItem>;

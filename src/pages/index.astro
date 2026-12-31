@@ -12,9 +12,9 @@ import { roles } from '../data/roles';
 import { heroClips } from '../data/clips';
 import { homeProjects, homeTools, homeCredits, homeBeliefs } from '../data/home';
 
-const title = 'Travis French — Technical Producer, Technical Designer, and DevEx Engineer';
+const title = 'Travis French — Technical Producer, Technical Designer, and DevEx';
 const description =
-  'Travis French is a technical producer, technical designer, and DevEx engineer for game teams. He builds Unity tools, sets up releases, and helps teams decide what to ship.';
+  'Travis French is a technical producer and technical designer for game teams who also does DevEx work. He builds Unity tools, sets up releases, and helps teams decide what to ship.';
 ---
 
 <BaseLayout
@@ -56,19 +56,19 @@ const description =
     </div>
   </section>
 
-  <ProofStrip items={proof.home} />
-
   <section class="section role-pages" id="roles" aria-labelledby="roles-title">
     <div class="wrap">
       <SectionHead
         eyebrow="Roles"
-        title="Some ways I serve"
+        title="Find the right role."
         titleId="roles-title"
-        intro="I offer experience in multiple roles."
+        intro="Pick the role that fits your team. Each page shows the work for that role."
       />
       <RoleList items={[roles.production, roles.technicalDesign, roles.devex]} />
     </div>
   </section>
+
+  <ProofStrip items={proof.home} />
 
   <section class="section work" id="work">
     <div class="wrap">

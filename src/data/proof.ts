@@ -25,7 +25,7 @@ export const proof = {
   devex: [
     { value: '30 → 5 min', caption: 'weekly build time after I wrote the build script' },
     { value: '5 → 1 min', caption: 'item creation with my Gallivant tool' },
-    { value: '3 environments', caption: 'in the release pipeline for Steam on Windows and Mac' },
+    { value: '3 stages', caption: 'development, test, and production for Steam on Windows and Mac' },
     { value: '10+ years', caption: 'in IT before I moved into games' },
   ],
 } satisfies Record<'home' | 'production' | 'technicalDesign' | 'devex', ProofItem[]>;

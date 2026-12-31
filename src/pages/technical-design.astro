@@ -5,15 +5,14 @@ import ProofStrip from '../components/ProofStrip.astro';
 import SectionHead from '../components/SectionHead.astro';
 import RoleList from '../components/RoleList.astro';
 import SystemCard from '../components/SystemCard.astro';
-import BeliefCard from '../components/BeliefCard.astro';
 import { proof } from '../data/proof';
 import { roles } from '../data/roles';
 import { heroClips } from '../data/clips';
-import { systemCards, roleBeliefs } from '../data/rolePages';
+import { systemCards } from '../data/rolePages';
 
 const title = 'Technical Design — Travis French';
 const description =
-  'Travis French is a technical designer who builds gameplay systems, player tools, and pipelines in Unity. He worked on Horse Riding Classic (2,000+ copies, 98% positive), the Super Duper Siege demo (1,200+ downloads), and built the Gallivant item tool.';
+  'Travis French is a technical designer who builds gameplay systems and tools in Unity. He worked on Horse Riding Classic (2,000+ copies, 98% positive), the Super Duper Siege demo (1,200+ downloads), and built the Gallivant item tool.';
 ---
 
 <BaseLayout
@@ -23,19 +22,20 @@ const description =
   roleStyles
   footerBackHref="#main"
   footerBackLabel="Back to top ↑"
+  footerLede="I'm open to technical design roles. Email and LinkedIn are both great ways to reach me."
 >
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow">Technical Design</p>
-        <h1>I eliminate <em>friction</em> and convert <em>assumptions</em> into <em>evidence.</em></h1>
-        <p class="hero-lede">I'm a force accelerator. I hunt for ways of making the pipeline go smoothly and replace speculation with evidence by building actionable prototypes desgined to test assumptions and make ideas tangible.</p>
+        <h1>I build the <em>systems</em> and <em>tools</em> a game needs.</h1>
+        <p class="hero-lede">I'm a technical designer who works in Unity. I build gameplay systems that players feel, tools that make content easier to make, and the systems that carry story into the game. On Horse Riding Classic I built the pathfinding system and Horse Sense, a trail that helped players find apples. On Gallivant I built an item creation tool that cut a 5-minute task to under 1 minute. On RAPID DESCENT I built the narrative and audio tools for the late-game story.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#work">See design work
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v11m0 0-4-4m4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <a class="btn btn-outline-light" href="assets/travis-french-resume.pdf" download>Download résumé
+          <a class="btn btn-primary" href="assets/travis-french-resume.pdf" download>Download résumé
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-outline-light" href="#work">See design work
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v11m0 0-4-4m4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
         <p class="hero-note">Greater Seattle Area · Open to production, technical design, and DevEx roles.</p>
@@ -58,8 +58,8 @@ const description =
     <div class="wrap">
       <SectionHead
         eyebrow="Where it shows up"
-        title="Design work."
-        intro="Systems and tools, with the problem and the result shown. Each article takes about a minute."
+        title="Three stories from design work."
+        intro="Systems and tools, each with the problem and the result. Each page takes about a minute."
       />
 
       <div class="system-grid">
@@ -76,27 +76,9 @@ const description =
     </div>
   </section>
 
-  <section class="section approach" id="approach">
+  <section class="section role-pages role-pages--quiet" aria-labelledby="other-roles">
     <div class="wrap">
-      <SectionHead eyebrow="How I work" title="Three things I do in technical design." />
-
-      <div class="belief-grid">
-        {roleBeliefs.technicalDesign.map((belief) => (
-          <BeliefCard
-            number={belief.number}
-            title={belief.title}
-            text={belief.text}
-            linkHref={belief.linkHref}
-            linkText={belief.linkText}
-          />
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section role-pages" aria-labelledby="other-roles">
-    <div class="wrap">
-      <SectionHead eyebrow="More roles" title="Other ways I serve" titleId="other-roles" />
+      <h2 class="other-roles-title" id="other-roles">Other roles</h2>
       <RoleList items={[roles.production, roles.devex]} />
     </div>
   </section>

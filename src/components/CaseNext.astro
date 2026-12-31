@@ -12,7 +12,7 @@ interface Props {
 const { links } = Astro.props;
 ---
 
-<nav class="case-next" aria-label="More articles">
+<nav class="case-next" aria-label="Where to go next">
   {links.map((link) => (
     <a href={link.href}><span>{link.kicker}</span><strong>{link.title} <span aria-hidden="true">→</span></strong></a>
   ))}
