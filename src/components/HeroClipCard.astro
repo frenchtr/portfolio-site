@@ -1,0 +1,36 @@
+---
+interface Props {
+  variant?: 'hrc' | 'sds';
+  videoSrc: string;
+  poster: string;
+  ariaLabel: string;
+  caption: string;
+  mediaTag: string;
+  fallbackUrl?: string;
+  fallbackLabel?: string;
+}
+
+const {
+  variant,
+  videoSrc,
+  poster,
+  ariaLabel,
+  caption,
+  mediaTag,
+  fallbackUrl,
+  fallbackLabel,
+} = Astro.props;
+
+---
+
+<figure class:list={['hero-clip-card', variant && `hero-clip-card--${variant}`, 'clip-shell']}>
+  <video autoplay muted loop playsinline preload="metadata" poster={poster} aria-label={ariaLabel}>
+    <source src={videoSrc} type="video/mp4">
+    Your browser does not support HTML video.{fallbackUrl && fallbackLabel && <> <a href={fallbackUrl}>{fallbackLabel}</a>.</>}
+  </video>
+  <figcaption class="hero-clip-caption">{caption}</figcaption>
+  <div class="media-bar">
+    <span class="media-tag">{mediaTag}</span>
+    <button class="clip-toggle" type="button" aria-pressed="true">Pause clip</button>
+  </div>
+</figure>

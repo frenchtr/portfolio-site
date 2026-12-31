@@ -1,0 +1,136 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseHeroMedia from '../../components/CaseHeroMedia.astro';
+import CaseFacts from '../../components/CaseFacts.astro';
+import CaseAside from '../../components/CaseAside.astro';
+import CaseNext from '../../components/CaseNext.astro';
+import { cases } from '../../data/cases';
+
+const title = 'Horse Riding Classic — Case study — Travis French';
+const description =
+  "How Travis French built Horse Sense, a particle trail that helped players find apples in Horse Riding Classic, and the game's pathfinding system.";
+const data = cases['horse-riding-classic'];
+const heroMedia = {
+  type: 'video' as const,
+  videoSrc: '../assets/hrc-clip.mp4',
+  poster: '../assets/hrc-poster.jpg',
+  ariaLabel: 'Muted gameplay clip from the Horse Riding Classic trailer.',
+  mediaTag: 'Muted clip · 0:18 · from the trailer',
+  fallbackUrl: 'https://store.steampowered.com/app/4384880/Horse_Riding_Classic/',
+  fallbackLabel: 'Watch the trailer on Steam',
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  bodyClass="case-page"
+  root="../"
+  footerBackHref="../index.html#work"
+  footerBackLabel="All projects ↑"
+  footerReveal={false}
+>
+  <!-- Best-effort draft built from docs/fact-sheet.md. Travis will replace the copy. -->
+  <header class="case-header">
+    <div class="wrap">
+      <a class="back-link" href="../index.html#work"><span aria-hidden="true">←</span> Back to the work</a>
+      <p class="eyebrow">Shipped on Steam · Feb 2026 · Technical design</p>
+      <h1>Horse Riding Classic</h1>
+      <p class="case-lede">A collectathon where players fly around on their horse in search of apples, love, and an end to tyranny. Early playtests showed players could not find the apples. I designed and built Horse Sense, a trail that helped players find them, and the game's pathfinding system. The game shipped on Steam and sold 2,000+ copies.</p>
+
+      <CaseHeroMedia media={heroMedia} />
+    </div>
+  </header>
+
+  <CaseFacts facts={data.facts} />
+
+  <section class="case-body">
+    <div class="wrap case-layout">
+      <CaseAside text={data.aside.text} links={data.aside.links} />
+
+      <div class="case-main">
+        <section class="case-section reveal">
+          <h2>Setup</h2>
+          <p>Horse Riding Classic is a collectathon built by a team of 7 people. It shipped on Steam in February 2026. I was the Technical Designer. I built the game's pathfinding system and the player-facing features around finding apples.</p>
+          <p>Players flew around the world on their horse, searching for apples. Finding apples was a core part of the game, so how it felt to search mattered.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>The problem</h2>
+          <p>Early playtests showed players were struggling to find apples in our world. Players spent time hunting instead of playing. The game needed a way to help them notice where to go next, without simply handing them every apple.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>How I thought about it</h2>
+          <p>The goal was not more apples on screen. It was to help players notice where to go next. A trail could point toward apples while still letting players explore. If the trail came from the horse and the game's fiction, it would feel like a natural part of the world.</p>
+          <p>The apples also had to sit in places the game could reach. That meant the pathfinding system and the search had to fit together.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>What I did</h2>
+
+          <div class="owned-block">
+            <div>
+              <h3>Built the pathfinding system</h3>
+              <p>I built the pathfinding system the game used to move around the world, so the apples and the trail fit the space players were riding through.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">The player loop</span>
+              <div class="flow">
+                <div class="flow-row">
+                  <div class="flow-node flow-node--sky">Explore the world<small>search for apples</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node">Follow Horse Sense<small>a particle trail</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node flow-node--dark">Find the apple<small>keep playing</small></div>
+                </div>
+              </div>
+              <figcaption>A simple diagram of the loop, not a game capture.</figcaption>
+            </figure>
+          </div>
+
+          <div class="owned-block">
+            <div>
+              <h3>Designed and built Horse Sense</h3>
+              <p>I designed and built Horse Sense, a particle trail that helped players find the apples scattered through the game. It showed players the way without removing the search.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">What changed</span>
+              <div class="flow">
+                <div class="flow-row">
+                  <div class="flow-node flow-node--coral">Playtest: players hunt<small>apples are hard to spot</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node flow-node--sky">Horse Sense trail<small>points the way</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node flow-node--dark">Players find apples<small>more time playing</small></div>
+                </div>
+              </div>
+              <figcaption>A simple diagram, not a real capture. Replace it with a real screenshot or capture when available.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Outcome</h2>
+          <div class="case-result">
+            <span class="label">Result</span>
+            <p>The game shipped on Steam in February 2026. It sold more than 2,000 copies and holds 98% positive reviews as of December 2026. Players could follow the trail to the apples instead of hunting for them.</p>
+            <div class="case-links">
+              <a class="text-link" href="https://store.steampowered.com/app/4384880/Horse_Riding_Classic/" target="_blank" rel="noopener">View on Steam <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Lessons Learned</h2>
+          <div class="lesson">
+            <p>A small trail solved a big search problem.</p>
+          </div>
+          <p>Watch what players do in playtests, not only what they say. A small helper that fits the fiction can fix a large frustration.</p>
+        </section>
+
+        <CaseNext links={data.next} />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

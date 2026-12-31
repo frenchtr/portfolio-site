@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TestimonialCard from '../components/TestimonialCard.astro';
+import { testimonials } from '../data/testimonials';
+
+const title = 'Testimonials — Travis French';
+const description = 'Quotes from people who have worked with Travis French on game teams.';
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  bodyClass="case-page"
+  footerBackHref="index.html#approach"
+  footerBackLabel="Back to how I work ↑"
+  footerReveal={false}
+>
+  <header class="case-header">
+    <div class="wrap">
+      <a class="back-link" href="index.html#approach"><span aria-hidden="true">←</span> Back to how I work</a>
+      <p class="eyebrow">Testimonials</p>
+      <h1>What teammates say</h1>
+      <p class="case-lede">One specific quote each from people I have worked with. Specific is stronger than general, so I asked for the one thing each person saw me do.</p>
+    </div>
+  </header>
+
+  <section class="testimonial-section" aria-label="Testimonials">
+    <div class="wrap">
+      <div class="placeholder-note">
+        <strong>Placeholder page</strong>
+        The quotes below are placeholders. Real quotes will go in as teammates confirm them.
+      </div>
+
+      <div class="testimonial-grid">
+        {testimonials.map((testimonial) => (
+          <TestimonialCard
+            tag={testimonial.tag}
+            quote={testimonial.quote}
+            name={testimonial.name}
+            org={testimonial.org}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

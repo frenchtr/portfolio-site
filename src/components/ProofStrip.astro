@@ -1,0 +1,23 @@
+---
+interface ProofItem {
+  value: string;
+  caption: string;
+}
+
+interface Props {
+  items: ProofItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<section class="proof" aria-label="Proof at a glance">
+  <div class="wrap proof-grid">
+    {items.map((item) => (
+      <div class="proof-item">
+        <strong>{item.value}</strong>
+        <span>{item.caption}</span>
+      </div>
+    ))}
+  </div>
+</section>

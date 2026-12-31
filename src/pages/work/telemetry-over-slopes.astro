@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseFacts from '../../components/CaseFacts.astro';
+import CaseAside from '../../components/CaseAside.astro';
+import CaseNext from '../../components/CaseNext.astro';
+import { cases } from '../../data/cases';
+
+const title = 'Why telemetry was more important than sloped terrain — Travis French';
+const description =
+  'On Running Rampant, the team wanted to add sloped terrain. Travis French asked the team what they would learn if they built it, and they chose telemetry and a release instead.';
+const data = cases['telemetry-over-slopes'];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  bodyClass="case-page"
+  root="../"
+  footerBackHref="../index.html#work"
+  footerBackLabel="All projects ↑"
+  footerReveal={false}
+>
+  <!-- Draft: built from interview notes in docs/stories.md. Travis will replace or expand this copy. -->
+  <header class="case-header">
+    <div class="wrap">
+      <a class="back-link" href="../index.html#approach"><span aria-hidden="true">←</span> Back to how I work</a>
+      <p class="eyebrow">Running Rampant · Decision story · 2026–Present</p>
+      <h1 class="case-title--long">Why telemetry was more important than sloped terrain</h1>
+      <p class="case-lede">On Running Rampant, the team wanted to add sloped terrain. I asked everyone to stop and look back at why we were doing this. We chose telemetry and a real release instead. Here is how we made that call.</p>
+
+      <figure class="case-quote">
+        <blockquote>What will we learn if we build it?</blockquote>
+        <figcaption>The question I asked the team</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <CaseFacts facts={data.facts} />
+
+  <section class="case-body">
+    <div class="wrap case-layout">
+      <CaseAside text={data.aside.text} links={data.aside.links} />
+
+      <div class="case-main">
+        <section class="case-section reveal">
+          <h2>Setup</h2>
+          <p>Running Rampant is a live-services student project at DigiPen. We adopted a game another team had built and worked to improve it with data-driven decisions and continuous development under a games-as-a-service (GaaS) model.</p>
+          <p>I was the Technical Producer for 8 people across 2 disciplines. We all wanted jobs and tangible experience that would help us get there. That shared goal was the reason for the work, and every choice had to serve it.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>The problem</h2>
+          <p>The team wanted to add sloped terrain. It was a visible feature, and it felt like progress. But it would cost time, and we still had no real data on how players used the game.</p>
+          <p>We were close to a release candidate. We had to decide where the rest of our time went: a new feature, or the data and the release that would show what we had learned.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>How I thought about it</h2>
+          <p>I asked the team to look back at why we were doing this. Would slopes show our skills better? Or would telemetry and a real release give us more to show?</p>
+          <p>The team came first. Work had to give us skills we could show. Telemetry would tell us how players used the game and guide the next feature. A release would give us something real to point to. Data-driven decisions only help if the data exists.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>What I did</h2>
+
+          <div class="owned-block">
+            <div>
+              <h3>Asked the team to stop and weigh two options</h3>
+              <p>I asked everyone to stop and look at the two options side by side: build the new mechanic, or add telemetry to the runner we already had. Telemetry won. We dropped the slopes and put that time into telemetry and a release candidate.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">What will we learn if we build it?</span>
+              <div class="option-grid">
+                <div class="option-card">
+                  <h4>Build sloped terrain</h4>
+                  <ul>
+                    <li>A new feature to polish and debug</li>
+                    <li>No real data on how players use the game</li>
+                    <li>Less time for the release</li>
+                  </ul>
+                </div>
+                <div class="option-card option-card--chosen">
+                  <span class="option-verdict">We chose this</span>
+                  <h4>Add telemetry and release</h4>
+                  <ul>
+                    <li>Real data to guide the next feature</li>
+                    <li>A release candidate to show for the work</li>
+                    <li>Skills we can point to in a job search</li>
+                  </ul>
+                </div>
+              </div>
+              <figcaption>A hand-drawn diagram of the choice, not a real capture.</figcaption>
+            </figure>
+          </div>
+
+          <div class="owned-block">
+            <div>
+              <h3>Put the time into telemetry and a release</h3>
+              <p>We dropped the slopes and kept working toward a release candidate. The team reached it with telemetry in place, so the next round of work can start from real data.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">From choice to release candidate</span>
+              <div class="flow">
+                <div class="flow-row">
+                  <div class="flow-node flow-node--sky">Ask why<small>what will we learn?</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node">Drop the slopes<small>cut the new feature</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node">Add telemetry<small>collect real data</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node flow-node--dark">Release candidate<small>telemetry in place</small></div>
+                </div>
+              </div>
+              <figcaption>A hand-drawn diagram of the path, not a real capture.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Outcome</h2>
+          <div class="case-result">
+            <span class="label">Result</span>
+            <p>Development is complete, and the team reached a release candidate with telemetry in place. The public release is not official yet: it is on hold because of blockers from Google, and there is no public store page. The team ran out of time for the data analysis in fall 2026, so that analysis is planned for spring 2027.</p>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Lessons Learned</h2>
+          <div class="lesson">
+            <p>Before you build a feature, ask what you will learn from it. A new feature feels like progress, but data and a release can teach you more.</p>
+          </div>
+          <p>I also learned to be honest about what is not finished yet. The data loop is not complete until someone reads the data. We ran out of time for that step in fall 2026, so we named it as the next step.</p>
+        </section>
+
+        <CaseNext links={data.next} />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,173 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseHeroMedia from '../../components/CaseHeroMedia.astro';
+import CaseFacts from '../../components/CaseFacts.astro';
+import CaseAside from '../../components/CaseAside.astro';
+import CaseNext from '../../components/CaseNext.astro';
+import { cases } from '../../data/cases';
+
+const title = 'Super Duper Siege — Case study — Travis French';
+const description =
+  'How Travis French gave the Super Duper Siege team a two-week release cadence and built the release tooling behind a Steam demo that passed 1,200 downloads.';
+const data = cases['super-duper-siege'];
+const heroMedia = {
+  type: 'video' as const,
+  videoSrc: '../assets/sds-clip.mp4',
+  poster: '../assets/sds-screen-1.jpg',
+  ariaLabel: 'Muted gameplay clip from the Super Duper Siege demo trailer.',
+  mediaTag: 'Muted clip · 0:18 · from the demo trailer',
+  fallbackUrl: 'https://store.steampowered.com/app/5109660/Super_Duper_Siege_Demo/',
+  fallbackLabel: 'Watch the demo trailer on Steam',
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  bodyClass="case-page"
+  root="../"
+  footerBackHref="../index.html#work"
+  footerBackLabel="All projects ↑"
+  footerReveal={false}
+>
+  <header class="case-header">
+    <div class="wrap">
+      <a class="back-link" href="../index.html#work"><span aria-hidden="true">←</span> Back to the work</a>
+      <p class="eyebrow">Steam demo · Sep 2026 · Production and tooling</p>
+      <h1>Super Duper Siege</h1>
+      <p class="case-lede">A tower defense roguelike from Juice Cube, built by 7 people. The team had no release rhythm, so I proposed a two-week cadence and built the tooling to make it stick. The demo shipped on Steam and passed 1,200 downloads.</p>
+
+      <CaseHeroMedia media={heroMedia} />
+    </div>
+  </header>
+
+  <CaseFacts facts={data.facts} />
+
+  <section class="case-body">
+    <div class="wrap case-layout">
+      <CaseAside text={data.aside.text} links={data.aside.links} />
+
+      <div class="case-main">
+        <section class="case-section reveal">
+          <h2>Setup</h2>
+          <p>Juice Cube planned to ship a demo of Super Duper Siege on Steam for Windows and Mac on September 3, 2026, then follow with the full game. I joined as Senior Technical Designer from May to September 2026. The team was 7 people across 4 disciplines.</p>
+          <p>My part was the path from build to store, the reports after launch, and the tools around gameplay. The demo date was the goal the whole team shared.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>The problem</h2>
+          <p>Early on, the team had no release cadence. People worked on whatever they felt like instead of shared goals, and releases and playtests were inconsistent. I saw a volatile development cycle coming.</p>
+          <p>There was a second half to it. Every release had to be built by hand, step by step, for Windows and Mac. A regular schedule would only hold if releasing was cheap enough to repeat.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>How I thought about it</h2>
+          <p>A demo date only holds if releases are small, regular, and visible. So I treated two things as one problem: the rhythm of releases and the steps it took to build one.</p>
+          <p>If releases ran on a schedule with a theme tied to shared goals, the team would always know what mattered this week. If the release path was automated, the schedule would be easy to keep. The cadence gave the team direction. The tooling gave the cadence a way to survive.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>What I did</h2>
+
+          <div class="owned-block">
+            <div>
+              <h3>Proposed a two-week release cadence</h3>
+              <p>I asked the team what they thought about a regular cadence, with releases planned one to two weeks ahead and tied to shared goals. The team agreed and kept to it. Releases ran every two weeks, each with its own theme that work stayed aligned with.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">What changed</span>
+              <div class="flow">
+                <div class="flow-cols">
+                  <div class="flow-col">
+                    <h4>Before: no rhythm</h4>
+                    <div class="flow-row">
+                      <div class="flow-node flow-node--coral">Work picked by feel<small>no shared theme</small></div>
+                      <div class="flow-arrow" aria-hidden="true">↓</div>
+                      <div class="flow-node flow-node--coral">Releases when ready<small>inconsistent</small></div>
+                      <div class="flow-arrow" aria-hidden="true">↓</div>
+                      <div class="flow-node flow-node--coral">Little playtest feedback<small>late surprises</small></div>
+                    </div>
+                  </div>
+                  <div class="flow-col">
+                    <h4>After: a two-week cadence</h4>
+                    <div class="flow-row">
+                      <div class="flow-node flow-node--sky">A shared theme<small>planned 1–2 weeks ahead</small></div>
+                      <div class="flow-arrow" aria-hidden="true">↓</div>
+                      <div class="flow-node flow-node--dark">A release and playtest<small>every two weeks</small></div>
+                      <div class="flow-arrow" aria-hidden="true">↓</div>
+                      <div class="flow-node flow-node--dark">Feedback into the next theme<small>consistent direction</small></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flow-callout"><strong>What changed:</strong> releases stopped depending on whoever felt ready, and the team knew what the next two weeks were for.</div>
+              </div>
+              <figcaption>A hand-drawn diagram of the cadence, not a real capture.</figcaption>
+            </figure>
+          </div>
+
+          <div class="owned-block">
+            <div>
+              <h3>Built the release pipeline</h3>
+              <p>I planned the release strategy and built the automation for Steam on Windows and Mac, across development, test, and production. I built a release once, then moved that same build through each stage. Anything a machine could do, I automated. I also set up Unity Analytics and Unity Cloud Services so we could see how players played the demo.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">How the release path changed</span>
+              <div class="flow">
+                <div class="flow-cols">
+                  <div class="flow-col">
+                    <h4>Before: hand-built path</h4>
+                    <div class="flow-row">
+                      <div class="flow-node flow-node--coral">Build Windows<small>by hand</small></div>
+                      <div class="flow-arrow" aria-hidden="true">↓</div>
+                      <div class="flow-node flow-node--coral">Build Mac<small>by hand</small></div>
+                      <div class="flow-arrow" aria-hidden="true">↓</div>
+                      <div class="flow-node flow-node--coral">Upload and smoke test<small>step by step</small></div>
+                      <div class="flow-arrow" aria-hidden="true">↓</div>
+                      <div class="flow-node flow-node--coral">Promote to test, then production<small>manual</small></div>
+                    </div>
+                  </div>
+                  <div class="flow-col">
+                    <h4>After: the path I set up</h4>
+                    <div class="flow-row">
+                      <div class="flow-node flow-node--sky">Start a release<small>Windows + Mac</small></div>
+                      <div class="flow-arrow" aria-hidden="true">↓</div>
+                      <div class="flow-node flow-node--dark">Automated build<small>same steps every time</small></div>
+                      <div class="flow-arrow" aria-hidden="true">↓</div>
+                      <div class="flow-node flow-node--dark">Dev → Test<small>ready for checks</small></div>
+                      <div class="flow-arrow" aria-hidden="true">↓</div>
+                      <div class="flow-node flow-node--dark">Production → Steam<small>release candidate</small></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flow-callout"><strong>What changed:</strong> no one rebuilt a release by hand. Every build followed the same path.</div>
+              </div>
+              <figcaption>A hand-drawn diagram of the pipeline I set up, not a real capture.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Outcome</h2>
+          <div class="case-result">
+            <span class="label">Outcome</span>
+            <p>Releases ran on a two-week cadence with a theme for each one. Every build followed the same path. The demo launched on Steam on Sep 3, 2026 and passed 1,200 downloads. The full game is planned for Q1 2027.</p>
+            <div class="case-links">
+              <a class="text-link" href="https://store.steampowered.com/app/5109660/Super_Duper_Siege_Demo/" target="_blank" rel="noopener">Play the demo on Steam <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://store.steampowered.com/app/4698100/Super_Duper_Siege/" target="_blank" rel="noopener">Wishlist the full game <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Lessons Learned</h2>
+          <div class="lesson">
+            <p>A schedule only sticks when the path to a release is easy to walk.</p>
+          </div>
+          <p>I also learned to replace “I think it will be good or bad” talk with building the thing and testing it. On this team that meant trusting a regular playtest over a long guess.</p>
+        </section>
+
+        <CaseNext links={data.next} />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

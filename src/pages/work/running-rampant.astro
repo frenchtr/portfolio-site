@@ -1,0 +1,130 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseFacts from '../../components/CaseFacts.astro';
+import CaseAside from '../../components/CaseAside.astro';
+import CaseNext from '../../components/CaseNext.astro';
+import { cases } from '../../data/cases';
+
+const title = 'Running Rampant — Case study — Travis French';
+const description =
+  "How Travis French hired and led a team to adopt another team's live-services game at DigiPen, improve it with data-driven decisions, and keep everyone aligned on a shared goal.";
+const data = cases['running-rampant'];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  bodyClass="case-page"
+  root="../"
+  footerBackHref="../index.html#work"
+  footerBackLabel="All projects ↑"
+  footerReveal={false}
+>
+  <header class="case-header">
+    <div class="wrap">
+      <a class="back-link" href="../index.html#work"><span aria-hidden="true">←</span> Back to the work</a>
+      <p class="eyebrow">Student live-services project · 8 people · 2026–Present</p>
+      <h1>Running Rampant</h1>
+      <p class="case-lede">For my Senior project at DigiPen, I hired and led a team of talented developers to adopt a game another team had built and improve it under a live-services model. We all wanted jobs and tangible experience. My job was to keep us aligned on that shared goal and put the needs of the team over the needs of the game.</p>
+
+      <figure class="case-quote">
+        <blockquote>Continuous development across generations of students</blockquote>
+        <figcaption>What the project is built around</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <CaseFacts facts={data.facts} />
+
+  <section class="case-body">
+    <div class="wrap case-layout">
+      <CaseAside text={data.aside.text} links={data.aside.links} />
+
+      <div class="case-main">
+        <section class="case-section reveal">
+          <h2>Setup</h2>
+          <p>Running Rampant is a live-services student project at DigiPen that runs on continuous development across generations of students. It started with another team. We took it over to improve it with data-driven decisions and continuous development under a live-services (games-as-a-service, GaaS) model.</p>
+          <p>I hired and led the team of 8 people across 2 disciplines, starting in 2026. We all wanted jobs and tangible experience that would help us get there. That goal mattered as much as the game itself.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>The problem</h2>
+          <p>We inherited a game another team had built. We had to decide what to improve, how to make those calls from real data, and how to keep a steady rhythm of continuous development.</p>
+          <p>The harder problem was the goal. The team wanted jobs and tangible experience, and the project wanted a better game. Those goals usually line up, but not always. Work that looked good for the game did not always grow the team, and work that grew the team did not always grow the game. I had to keep everyone aligned on why we were there and choose the team's needs first.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>How I thought about it</h2>
+          <p>Before picking features, the team needed to agree on the Why. Our shared goal was tangible experience and jobs. The game was the vehicle, not the point.</p>
+          <p>If the team came first, then every choice had to serve two things: work that gave us skills we could show, and a process that kept the whole team moving. That also meant being honest about what we had inherited and asking what we still did not know. Data-driven decisions only help if the team can see the goal the data serves.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>What I did</h2>
+
+          <div class="owned-block">
+            <div>
+              <h3>Kept the shared goal visible</h3>
+              <p>The team kept a whiteboard in our space with a milestone goal and a sprint goal, both aligned to the shared project goal. I worked hard to repeat that goal every day, so the team could check each choice against why we were there.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">The whiteboard</span>
+              <div class="flow">
+                <div class="flow-row">
+                  <div class="flow-node flow-node--sky">Shared project goal<small>tangible experience and jobs</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node">Milestone goal<small>the shared finish line</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node">Sprint goal<small>what matters this sprint</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node flow-node--dark">Daily choices<small>checked against the goal</small></div>
+                </div>
+              </div>
+              <figcaption>A hand-drawn diagram of the whiteboard goals, not a real capture.</figcaption>
+            </figure>
+          </div>
+
+          <div class="owned-block">
+            <div>
+              <h3>Ran the process and kept the team aligned</h3>
+              <p>I ran Jira and the overall development process, meetings and working sessions, and acted as the contact for our stakeholders. I used rolling-wave planning: plan the near term in detail, and keep the rest loose until we know more. I also used story mapping, MoSCoW, and the Five Whys to turn broad goals into decisions the team could act on.</p>
+              <p>When priorities drifted, I pulled everyone back to the shared goal. When the coders disagreed on style, we held a short session at the whiteboard, agreed on one standard, wrote it down, made an <code>.editorconfig</code>, and stuck to it.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">Rolling-wave planning</span>
+              <div class="flow">
+                <div class="flow-row">
+                  <div class="flow-node flow-node--sky">Now<small>ready to act on</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node">Next<small>clear direction</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node">Later<small>keep loose for now</small></div>
+                </div>
+                <div class="flow-callout"><strong>How it helped:</strong> the team could act on the near term without locking in details we could not know yet.</div>
+              </div>
+              <figcaption>A hand-drawn diagram of the planning approach, not a real capture.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Outcome</h2>
+          <div class="case-result">
+            <span class="label">Result</span>
+            <p>Development is complete, and the team treats the project as released for development purposes. A release candidate was reached. The public release is not official yet: it is on hold because of blockers from Google, and there is no public store page.</p>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Lessons Learned</h2>
+          <div class="lesson">
+            <p>When a team adopts a game, it also adopts a goal. Keep the goal visible, and let the team's needs lead.</p>
+          </div>
+          <p>I also learned to watch for burnout. Match your own energy and investment to the team's. Be realistic about what the team can do in its time and environment, and be careful about stepping on toes.</p>
+        </section>
+
+        <CaseNext links={data.next} />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

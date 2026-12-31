@@ -1,0 +1,16 @@
+---
+interface Props {
+  tag?: string;
+  quote: string;
+  name: string;
+  org: string;
+}
+
+const { tag, quote, name, org } = Astro.props;
+---
+
+<article class="testimonial-card">
+  {tag && <span class="testimonial-tag">{tag}</span>}
+  <blockquote>{quote}</blockquote>
+  <cite>{name}<span>{org}</span></cite>
+</article>
