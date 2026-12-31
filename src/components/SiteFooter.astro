@@ -11,6 +11,7 @@ interface Props {
   extraLinks?: FooterLink[];
   reveal?: boolean;
   location?: string;
+  lede?: string;
 }
 
 const {
@@ -20,6 +21,7 @@ const {
   extraLinks = [],
   reveal = true,
   location = 'Greater Seattle Area · Open to production, technical design, and DevEx roles',
+  lede = 'I’m open to production, technical design, and DevEx roles. Email and LinkedIn are both great ways to reach me.',
 } = Astro.props;
 ---
 
@@ -29,7 +31,7 @@ const {
       <div class:list={[reveal && 'reveal']}>
         <p class="eyebrow">Contact</p>
         <h2>Struggling to ship? <em>Let me play support!</em></h2>
-        <p class="contact-lede">I’m open to production, technical design, and DevEx roles. Email and LinkedIn are both great ways to reach me.</p>
+        <p class="contact-lede">{lede}</p>
         <div class="contact-actions">
           <a class="btn btn-primary" href="mailto:hire.travis.french@gmail.com">Email me
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 5.5h13v9h-13zM3.8 6l6.2 4.6L16.2 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>

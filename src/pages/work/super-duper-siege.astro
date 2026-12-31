@@ -26,13 +26,13 @@ const heroMedia = {
   description={description}
   bodyClass="case-page"
   root="../"
-  footerBackHref="../index.html#work"
-  footerBackLabel="All projects ↑"
+  footerBackHref="../production.html#work"
+  footerBackLabel="More production stories ↑"
   footerReveal={false}
 >
   <header class="case-header">
     <div class="wrap">
-      <a class="back-link" href="../index.html#work"><span aria-hidden="true">←</span> Back to the work</a>
+      <a class="back-link" href="../production.html#work"><span aria-hidden="true">←</span> More production stories</a>
       <p class="eyebrow">Steam demo · Sep 2026 · Production and tooling</p>
       <h1>Super Duper Siege</h1>
       <p class="case-lede">A tower defense roguelike from Juice Cube, built by 7 people. The team had no release rhythm, so I proposed a two-week cadence and built the tooling to make it stick. The demo shipped on Steam and passed 1,200 downloads.</p>
@@ -105,7 +105,7 @@ const heroMedia = {
             </figure>
           </div>
 
-          <div class="owned-block">
+          <div class="owned-block" id="pipeline">
             <div>
               <h3>Built the release pipeline</h3>
               <p>I planned the release strategy and built the automation for Steam on Windows and Mac, across development, test, and production. I built a release once, then moved that same build through each stage. Anything a machine could do, I automated. I also set up Unity Analytics and Unity Cloud Services so we could see how players played the demo.</p>

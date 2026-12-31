@@ -72,11 +72,20 @@ export const cases: Record<CaseSlug, CaseData> = {
     },
     next: [
       {
+        kicker: 'Production · How I run releases',
+        title: 'See how I keep a team shipping',
+        href: '../production.html#work',
+      },
+      {
+        kicker: 'DevEx · How I build release pipelines',
+        title: 'See the tools and pipelines I build',
+        href: '../devex.html#work',
+      },
+      {
         kicker: 'Related article',
         title: 'Built for the wrong audience',
         href: 'super-duper-siege-wrong-audience.html',
       },
-      { kicker: 'Next article', title: 'RAPID DESCENT', href: 'rapid-descent.html' },
     ],
   },
   'horse-riding-classic': {
@@ -97,12 +106,20 @@ export const cases: Record<CaseSlug, CaseData> = {
           text: 'View on Steam ↗',
           external: true,
         },
-        { href: '../index.html#work', text: 'All projects →' },
+        { href: '../technical-design.html#work', text: 'More design stories →' },
       ],
     },
     next: [
-      { kicker: 'More articles', title: 'Super Duper Siege', href: 'super-duper-siege.html' },
-      { kicker: 'More articles', title: 'RAPID DESCENT', href: 'rapid-descent.html' },
+      {
+        kicker: 'Technical Design · Systems and tools',
+        title: 'See the systems and tools I build',
+        href: '../technical-design.html#work',
+      },
+      {
+        kicker: 'Another story',
+        title: 'Super Duper Siege: how I shipped a demo',
+        href: 'super-duper-siege.html',
+      },
     ],
   },
   'rapid-descent': {
@@ -128,14 +145,27 @@ export const cases: Record<CaseSlug, CaseData> = {
     aside: {
       text: 'I named the design–art scope gap early, and helped the team cut scope so art could catch up without losing the deadline.',
       links: [
-        { href: '../index.html#work', text: 'All projects →' },
+        { href: '../production.html#work', text: 'More production stories →' },
         { href: 'super-duper-siege.html', text: 'Super Duper Siege →' },
         { href: 'running-rampant.html', text: 'Running Rampant →' },
       ],
     },
     next: [
-      { kicker: 'Next article', title: 'Horse Riding Classic', href: 'horse-riding-classic.html' },
-      { kicker: 'More articles', title: 'Super Duper Siege', href: 'super-duper-siege.html' },
+      {
+        kicker: 'Production · How I run production',
+        title: 'See how I keep a team on time',
+        href: '../production.html#work',
+      },
+      {
+        kicker: 'DevEx · Builds and tools',
+        title: 'See how I cut repeat work',
+        href: '../devex.html#work',
+      },
+      {
+        kicker: 'Technical Design · Systems and tools',
+        title: 'See how I build tools for content',
+        href: '../technical-design.html#work',
+      },
     ],
   },
   'running-rampant': {
@@ -152,15 +182,23 @@ export const cases: Record<CaseSlug, CaseData> = {
     aside: {
       text: "I kept an 8-person team aligned on one shared goal while we adopted and improved another team's live game.",
       links: [
-        { href: '../index.html#work', text: 'All projects →' },
+        { href: '../production.html#work', text: 'More production stories →' },
         { href: 'super-duper-siege.html', text: 'Super Duper Siege →' },
         { href: 'rapid-descent.html', text: 'RAPID DESCENT →' },
         { href: 'telemetry-over-slopes.html', text: 'Why telemetry over slopes →' },
       ],
     },
     next: [
-      { kicker: 'More articles', title: 'Super Duper Siege', href: 'super-duper-siege.html' },
-      { kicker: 'More articles', title: 'RAPID DESCENT', href: 'rapid-descent.html' },
+      {
+        kicker: 'Production · How I run production',
+        title: 'See how I keep a team aligned',
+        href: '../production.html#work',
+      },
+      {
+        kicker: 'Related article',
+        title: 'Why telemetry over slopes',
+        href: 'telemetry-over-slopes.html',
+      },
     ],
   },
   'telemetry-over-slopes': {
@@ -178,13 +216,21 @@ export const cases: Record<CaseSlug, CaseData> = {
       text: 'I asked the team to weigh what we would learn from slopes against what we would learn from telemetry and a real release. Telemetry won, and we dropped the slopes.',
       links: [
         { href: 'running-rampant.html', text: 'Running Rampant full story →' },
-        { href: '../index.html#work', text: 'All projects →' },
+        { href: '../production.html#work', text: 'More production stories →' },
         { href: 'super-duper-siege.html', text: 'Super Duper Siege →' },
       ],
     },
     next: [
-      { kicker: 'More articles', title: 'Running Rampant', href: 'running-rampant.html' },
-      { kicker: 'More articles', title: 'Super Duper Siege', href: 'super-duper-siege.html' },
+      {
+        kicker: 'Production · How I run production',
+        title: 'See how I keep a team aligned',
+        href: '../production.html#work',
+      },
+      {
+        kicker: 'Full story',
+        title: 'Running Rampant',
+        href: 'running-rampant.html',
+      },
     ],
   },
   'super-duper-siege-wrong-audience': {
@@ -214,11 +260,20 @@ export const cases: Record<CaseSlug, CaseData> = {
     },
     next: [
       {
+        kicker: 'Production · Ship the right thing',
+        title: 'See how I keep a team shipping',
+        href: '../production.html#work',
+      },
+      {
+        kicker: 'Technical Design · Systems and tools',
+        title: 'See more of my design work',
+        href: '../technical-design.html#work',
+      },
+      {
         kicker: 'Related article',
         title: 'The release cadence story',
         href: 'super-duper-siege.html',
       },
-      { kicker: 'More articles', title: 'Horse Riding Classic', href: 'horse-riding-classic.html' },
     ],
   },
 };
