@@ -1,0 +1,19 @@
+---
+interface NextLink {
+  kicker: string;
+  title: string;
+  href: string;
+}
+
+interface Props {
+  links: NextLink[];
+}
+
+const { links } = Astro.props;
+---
+
+<nav class="case-next" aria-label="More articles">
+  {links.map((link) => (
+    <a href={link.href}><span>{link.kicker}</span><strong>{link.title} <span aria-hidden="true">→</span></strong></a>
+  ))}
+</nav>

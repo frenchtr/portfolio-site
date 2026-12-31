@@ -1,0 +1,86 @@
+---
+interface ProjectFact {
+  term: string;
+  value: string;
+}
+
+interface ProjectLink {
+  text: string;
+  href: string;
+  external?: boolean;
+}
+
+interface ProjectMedia {
+  videoSrc: string;
+  poster: string;
+  ariaLabel: string;
+  mediaTag: string;
+  fallbackUrl?: string;
+  fallbackLabel?: string;
+}
+
+interface Props {
+  layout: 'media-first' | 'body-first';
+  kicker: string;
+  title: string;
+  pitch: string;
+  facts: ProjectFact[];
+  keyContribution: string;
+  links: ProjectLink[];
+  media: ProjectMedia;
+}
+
+const { layout, kicker, title, pitch, facts, keyContribution, links, media } = Astro.props;
+---
+
+<article class:list={['feature', layout === 'media-first' ? 'feature-sds' : 'feature-split', 'reveal']}>
+  {layout === 'media-first' && (
+    <div class="feature-media clip-shell">
+      <video autoplay muted loop playsinline preload="metadata" poster={media.poster} aria-label={media.ariaLabel}>
+        <source src={media.videoSrc} type="video/mp4">
+        Your browser does not support HTML video.{media.fallbackUrl && media.fallbackLabel && <> <a href={media.fallbackUrl}>{media.fallbackLabel}</a>.</>}
+      </video>
+      <div class="media-bar">
+        <span class="media-tag">{media.mediaTag}</span>
+        <button class="clip-toggle" type="button" aria-pressed="true">Pause clip</button>
+      </div>
+    </div>
+  )}
+
+  <div class="feature-body">
+    <p class="project-kicker">{kicker}</p>
+    <h3>{title}</h3>
+    <p class="project-pitch">{pitch}</p>
+    <dl class="fact-list">
+      {facts.map((fact) => (
+        <div><dt>{fact.term}</dt><dd>{fact.value}</dd></div>
+      ))}
+    </dl>
+    <div class="key-contribution">
+      <span class="label">Key contribution</span>
+      <p>{keyContribution}</p>
+    </div>
+    <div class="card-links">
+      {links.map((link) =>
+        link.external ? (
+          <a class="text-link" href={link.href} target="_blank" rel="noopener">{link.text} <span class="arrow" aria-hidden="true">↗</span></a>
+        ) : (
+          <a class="text-link" href={link.href}>{link.text} <span class="arrow" aria-hidden="true">→</span></a>
+        )
+      )}
+    </div>
+  </div>
+
+  {layout === 'body-first' && (
+    <div class="feature-media clip-shell">
+      <video autoplay muted loop playsinline preload="metadata" poster={media.poster} aria-label={media.ariaLabel}>
+        <source src={media.videoSrc} type="video/mp4">
+        Your browser does not support HTML video.{media.fallbackUrl && media.fallbackLabel && <> <a href={media.fallbackUrl}>{media.fallbackLabel}</a>.</>}
+      </video>
+      <div class="media-bar">
+        <span class="media-tag">{media.mediaTag}</span>
+        <button class="clip-toggle" type="button" aria-pressed="true">Pause clip</button>
+      </div>
+    </div>
+  )}
+</article>

@@ -1,0 +1,49 @@
+---
+type HeroMedia =
+  | {
+      type: 'video';
+      videoSrc: string;
+      poster: string;
+      ariaLabel: string;
+      mediaTag: string;
+      fallbackUrl?: string;
+      fallbackLabel?: string;
+    }
+  | {
+      type: 'image';
+      src: string;
+      alt: string;
+      width: number;
+      height: number;
+      mediaTag: string;
+    };
+
+interface Props {
+  media: HeroMedia;
+  style?: string;
+}
+
+const { media, style } = Astro.props;
+---
+
+<div class={media.type === 'video' ? 'case-hero-media clip-shell' : 'case-hero-media'} style={style}>
+  {media.type === 'video' ? (
+    <>
+      <video autoplay muted loop playsinline preload="metadata" poster={media.poster} aria-label={media.ariaLabel}>
+        <source src={media.videoSrc} type="video/mp4">
+        Your browser does not support HTML video.{media.fallbackUrl && media.fallbackLabel && <> <a href={media.fallbackUrl}>{media.fallbackLabel}</a>.</>}
+      </video>
+      <div class="media-bar">
+        <span class="media-tag">{media.mediaTag}</span>
+        <button class="clip-toggle" type="button" aria-pressed="true">Pause clip</button>
+      </div>
+    </>
+  ) : (
+    <>
+      <img src={media.src} alt={media.alt} width={media.width} height={media.height}>
+      <div class="media-bar">
+        <span class="media-tag">{media.mediaTag}</span>
+      </div>
+    </>
+  )}
+</div>

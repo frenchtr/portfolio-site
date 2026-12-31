@@ -1,0 +1,21 @@
+---
+interface Props {
+  metric: { from?: string; to: string };
+  title: string;
+  text: string;
+  source: string;
+}
+
+const { metric, title, text, source } = Astro.props;
+---
+
+<article class="tool-card reveal">
+  <div class="tool-metric">
+    {metric.from && <span class="from">{metric.from}</span>}
+    {metric.from && <span aria-hidden="true">→</span>}
+    <span class="to">{metric.to}</span>
+  </div>
+  <h3>{title}</h3>
+  <p>{text}</p>
+  <span class="tool-source">{source}</span>
+</article>

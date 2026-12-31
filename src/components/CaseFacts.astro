@@ -1,0 +1,20 @@
+---
+interface CaseFact {
+  term: string;
+  description: string;
+}
+
+interface Props {
+  facts: CaseFact[];
+}
+
+const { facts } = Astro.props;
+---
+
+<section class="case-facts" aria-label="Project facts">
+  <div class="wrap case-facts-grid">
+    {facts.map((fact) => (
+      <dl class="case-fact"><dt>{fact.term}</dt><dd>{fact.description}</dd></dl>
+    ))}
+  </div>
+</section>

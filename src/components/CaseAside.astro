@@ -1,0 +1,29 @@
+---
+interface AsideLink {
+  href: string;
+  text: string;
+  external?: boolean;
+}
+
+interface Props {
+  text: string;
+  links: AsideLink[];
+  label?: string;
+}
+
+const { text, links, label = 'Key contribution' } = Astro.props;
+---
+
+<aside class="case-aside" aria-label="Key contribution">
+  <span class="label">{label}</span>
+  <p>{text}</p>
+  <div class="aside-links">
+    {links.map((link) =>
+      link.external ? (
+        <a href={link.href} target="_blank" rel="noopener">{link.text}</a>
+      ) : (
+        <a href={link.href}>{link.text}</a>
+      )
+    )}
+  </div>
+</aside>

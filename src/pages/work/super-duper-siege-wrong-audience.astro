@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseHeroMedia from '../../components/CaseHeroMedia.astro';
+import CaseFacts from '../../components/CaseFacts.astro';
+import CaseAside from '../../components/CaseAside.astro';
+import CaseNext from '../../components/CaseNext.astro';
+import { cases } from '../../data/cases';
+
+const title = 'Why Super Duper Siege was built for the wrong audience — Travis French';
+const description =
+  'The Super Duper Siege team planned around exploration. Players and the design told us that was not what they came for, so we moved our effort into buildcrafting.';
+const data = cases['super-duper-siege-wrong-audience'];
+const heroMedia = {
+  type: 'image' as const,
+  src: '../assets/sds-screen-2.jpg',
+  alt: 'A choice screen from Super Duper Siege: three upgrade paths shown as cards against a dark background.',
+  width: 1920,
+  height: 1080,
+  mediaTag: 'A choice screen from the shipped demo · from the Steam demo page',
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  bodyClass="case-page"
+  root="../"
+  footerBackHref="../index.html#work"
+  footerBackLabel="All projects ↑"
+  footerReveal={false}
+>
+  <!-- Best-effort draft built from the short write-up Travis gave. He will replace the copy. -->
+  <header class="case-header">
+    <div class="wrap">
+      <a class="back-link" href="../index.html#work"><span aria-hidden="true">←</span> Back to the work</a>
+      <p class="eyebrow">Super Duper Siege · Design direction · How I work</p>
+      <h1 class="case-title--long">Why Super Duper Siege was built for the wrong audience</h1>
+      <p class="case-lede">We planned Super Duper Siege around exploration. Players told us, and the design told us, that was not what they came for. So we moved away from exploration and leaned hard into buildcrafting.</p>
+
+      <CaseHeroMedia media={heroMedia} />
+    </div>
+  </header>
+
+  <CaseFacts facts={data.facts} />
+
+  <section class="case-body">
+    <div class="wrap case-layout">
+      <CaseAside text={data.aside.text} links={data.aside.links} />
+
+      <div class="case-main">
+        <section class="case-section reveal">
+          <h2>Setup</h2>
+          <p>Super Duper Siege is an open-world tower defense roguelike from Juice Cube, built by 7 people across 4 disciplines. The team planned the demo with exploration as a large part of the experience: players would roam the world and find things on the way to the fight. I was the Senior Technical Designer from May to September 2026.</p>
+          <p>Players could build crazy combos to reclaim their kingdom and fight off the Super Worm. The plan treated exploration and buildcrafting as two pillars of the same game.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>The problem</h2>
+          <p>As we kept building and testing, the picture changed. Exploration was not what the target audience wanted or was interested in. It also fought the design in other ways, pulling effort away from the parts players liked most.</p>
+          <p>We were building for an audience that was not in the room. The plan still said exploration mattered, even as the evidence pointed the other way.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>How I thought about it</h2>
+          <p>The team's goal was to ship a demo players would want to keep playing. So we compared what players actually wanted with what we were building. If exploration was not the draw, then more exploration would not make the game better.</p>
+          <p>Buildcrafting was already a strength: players built crazy combos. The question became where to put our limited time. A smaller game aimed at the right players would do better than a bigger game aimed at no one.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>What I did</h2>
+
+          <div class="owned-block">
+            <div>
+              <h3>Helped the team make the call</h3>
+              <p>We decided to move away from exploration and lean really heavily into the buildcrafting elements of the game. I helped make that call and shift our work behind it, so the team spent its time on the part players wanted.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">Two directions</span>
+              <div class="option-grid">
+                <div class="option-card">
+                  <h4>Keep pushing exploration</h4>
+                  <ul>
+                    <li>Build for players who did not want it</li>
+                    <li>Exploration fights the rest of the design</li>
+                    <li>Less time for what players liked</li>
+                  </ul>
+                </div>
+                <div class="option-card option-card--chosen">
+                  <span class="option-verdict">We chose this</span>
+                  <h4>Lean into buildcrafting</h4>
+                  <ul>
+                    <li>Put effort where players already engaged</li>
+                    <li>Build crazy combos at the center</li>
+                    <li>A demo aimed at the right audience</li>
+                  </ul>
+                </div>
+              </div>
+              <figcaption>A hand-drawn diagram of the choice, not a real capture.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Outcome</h2>
+          <div class="case-result">
+            <span class="label">Result</span>
+            <p>The demo launched on Steam on Sep 3, 2026 and passed 1,200 downloads. The shipped demo leads with buildcrafting: players combine upgrades and build crazy combos to reclaim their kingdom. The full game is planned for Q1 2027.</p>
+            <div class="case-links">
+              <a class="text-link" href="https://store.steampowered.com/app/5109660/Super_Duper_Siege_Demo/" target="_blank" rel="noopener">Play the demo on Steam <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="text-link" href="super-duper-siege.html">Read the release cadence story <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Lessons Learned</h2>
+          <div class="lesson">
+            <p>A feature in the plan is still a guess until players show you they want it.</p>
+          </div>
+          <p>Build for the people who will play it. Test what they want early, and be willing to drop a feature the plan assumed, even when it is in the pitch.</p>
+        </section>
+
+        <CaseNext links={data.next} />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

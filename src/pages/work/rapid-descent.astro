@@ -1,0 +1,143 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseHeroMedia from '../../components/CaseHeroMedia.astro';
+import CaseFacts from '../../components/CaseFacts.astro';
+import CaseAside from '../../components/CaseAside.astro';
+import CaseNext from '../../components/CaseNext.astro';
+import { cases } from '../../data/cases';
+
+const title = 'RAPID DESCENT — Case study — Travis French';
+const description =
+  'How Travis French raised the design–art scope gap on RAPID DESCENT, helped the team cut scope, and delivered every milestone on time.';
+const data = cases['rapid-descent'];
+const heroMedia = {
+  type: 'video' as const,
+  videoSrc: '../assets/rapid-descent-clip.mp4',
+  poster: '../assets/rapid-descent-poster.jpg',
+  ariaLabel: 'Muted gameplay clip from the RAPID DESCENT trailer.',
+  mediaTag: 'Muted clip · 0:18 · from the trailer',
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  bodyClass="case-page"
+  root="../"
+  footerBackHref="../index.html#work"
+  footerBackLabel="All projects ↑"
+  footerReveal={false}
+>
+  <header class="case-header">
+    <div class="wrap">
+      <a class="back-link" href="../index.html#work"><span aria-hidden="true">←</span> Back to the work</a>
+      <p class="eyebrow">Student project · Sep 2025–Apr 2026 · Production</p>
+      <h1>RAPID DESCENT</h1>
+      <p class="case-lede">A first-person movement shooter built by 15 people across four disciplines. Design was moving faster than art could keep up. I raised the gap, the team cut scope, and every milestone landed on time.</p>
+
+      <CaseHeroMedia media={heroMedia} style="margin-bottom: 0;" />
+    </div>
+  </header>
+
+  <CaseFacts facts={data.facts} />
+
+  <section class="case-body">
+    <div class="wrap case-layout">
+      <CaseAside text={data.aside.text} links={data.aside.links} />
+
+      <div class="case-main">
+        <section class="case-section reveal">
+          <h2>Setup</h2>
+          <p>RAPID DESCENT was a first-person movement shooter built by 15 people across four disciplines from September 2025 to April 2026. I was the Technical Producer. I ran the schedule, Jira, the weekly build, and the conversations around scope.</p>
+          <p>The team was large and the milestones were fixed. My job was to make work visible and get scope calls made before they turned into surprises.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>The problem</h2>
+          <p>As the project moved on, the design team was moving much faster than the art team could keep up. Levels were whiteboxed and waiting for real art. Weapons were being made, but they had no models, VFX, or animations.</p>
+          <p>The gap kept growing. The plan assumed design and art would finish at the same pace, and that was not happening.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>How I thought about it</h2>
+          <p>This was not a motivation problem or a tooling problem. It was a scope problem. We could keep building new design work and let art fall further behind, or we could look at why the gap existed and decide what the game really needed.</p>
+          <p>I believed we were in trouble, and I said so. Then I asked the team to look hard at what we were doing and why there was such a gap. The only way to hit the deadline was to pick a game we could actually finish.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>What I did</h2>
+
+          <div class="owned-block">
+            <div>
+              <h3>Raised the gap with the team</h3>
+              <p>I told the team that I thought we were in trouble and that we needed a serious look at what we were doing and why there was such a gap. I put the two options side by side: keep adding design scope, or cut scope so art could catch up.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">Two ways to spend the rest of the schedule</span>
+              <div class="option-grid">
+                <div class="option-card">
+                  <h4>Keep adding design scope</h4>
+                  <ul>
+                    <li>More design work to build</li>
+                    <li>Art falls further behind</li>
+                    <li>Whiteboxed levels at the deadline</li>
+                  </ul>
+                </div>
+                <div class="option-card option-card--chosen">
+                  <span class="option-verdict">We chose this</span>
+                  <h4>Cut scope so art can catch up</h4>
+                  <ul>
+                    <li>Design cuts lower-priority work</li>
+                    <li>Art finishes the game we keep</li>
+                    <li>Every milestone lands on time</li>
+                  </ul>
+                </div>
+              </div>
+              <figcaption>A hand-drawn diagram of the choice, not a real capture.</figcaption>
+            </figure>
+          </div>
+
+          <div class="owned-block">
+            <div>
+              <h3>Made the call with the team</h3>
+              <p>The design team cut scope so art could catch up. I kept the schedule and the work visible so the cut stayed real: build reviews showed what was in and what was out, and feature leads owned their areas.</p>
+            </div>
+            <figure class="artifact">
+              <span class="artifact-label">What changed</span>
+              <div class="flow">
+                <div class="flow-row">
+                  <div class="flow-node flow-node--coral">Design moves ahead<small>art falls behind</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node flow-node--sky">Team looks at the gap<small>what and why</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node">Design cuts scope<small>lower-priority work</small></div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-node flow-node--dark">Art catches up<small>milestones hold</small></div>
+                </div>
+              </div>
+              <figcaption>A hand-drawn diagram of what changed, not a real capture.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Outcome</h2>
+          <div class="case-result">
+            <span class="label">Outcome</span>
+            <p>Design cut scope, art caught up, and every milestone landed on time. The team finished the game it planned, with a scope it could complete.</p>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>Lessons Learned</h2>
+          <div class="lesson">
+            <p>Name the gap while there is still time to choose what to cut.</p>
+          </div>
+          <p>A gap named early is a plan change. A gap named late is a surprise. I also learned to pick teammates carefully: everyone needs to want similar things from the project and put in similar effort. Hold people, and yourself, more accountable, and be more decisive.</p>
+        </section>
+
+        <CaseNext links={data.next} />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

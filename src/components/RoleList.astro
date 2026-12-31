@@ -1,0 +1,24 @@
+---
+interface RoleListItem {
+  name: string;
+  description: string;
+  href: string;
+  linkText: string;
+}
+
+interface Props {
+  items: RoleListItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<ul class="role-list reveal">
+  {items.map((item) => (
+    <li>
+      <strong>{item.name}</strong>
+      <span class="role-list-desc">{item.description}</span>
+      <a class="text-link" href={item.href}>{item.linkText}<span class="arrow" aria-hidden="true">→</span></a>
+    </li>
+  ))}
+</ul>

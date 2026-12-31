@@ -1,0 +1,71 @@
+---
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+
+interface FooterLink {
+  href: string;
+  label: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  bodyClass: string;
+  root?: '' | '../';
+  isHome?: boolean;
+  roleStyles?: boolean;
+  footerBackHref: string;
+  footerBackLabel: string;
+  footerLinks?: FooterLink[];
+  footerReveal?: boolean;
+  footerLocation?: string;
+}
+
+const {
+  title,
+  description,
+  bodyClass,
+  root = '',
+  isHome = false,
+  roleStyles = false,
+  footerBackHref,
+  footerBackLabel,
+  footerLinks = [],
+  footerReveal = true,
+  footerLocation,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <meta name="theme-color" content="#12263a">
+  <link rel="icon" href={`${root}assets/favicon.svg`} type="image/svg+xml">
+  <link rel="stylesheet" href={`${root}styles.css`}>
+  {roleStyles && <link rel="stylesheet" href={`${root}hero-clip.css`}>}
+  {roleStyles && <link rel="stylesheet" href={`${root}roles.css`}>}
+  <script is:inline src={`${root}script.js`} defer></script>
+</head>
+<body class={bodyClass}>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <SiteHeader root={root} isHome={isHome} />
+
+  <main id="main">
+    <slot />
+  </main>
+
+  <SiteFooter
+    root={root}
+    backHref={footerBackHref}
+    backLabel={footerBackLabel}
+    extraLinks={footerLinks}
+    reveal={footerReveal}
+    location={footerLocation}
+  />
+</body>
+</html>

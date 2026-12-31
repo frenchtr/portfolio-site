@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroClipCard from '../components/HeroClipCard.astro';
+import ProofStrip from '../components/ProofStrip.astro';
+import SectionHead from '../components/SectionHead.astro';
+import RoleList from '../components/RoleList.astro';
+import SystemCard from '../components/SystemCard.astro';
+import BeliefCard from '../components/BeliefCard.astro';
+import { proof } from '../data/proof';
+import { roles } from '../data/roles';
+import { heroClips } from '../data/clips';
+import { systemCards, roleBeliefs } from '../data/rolePages';
+
+const title = 'Technical Design — Travis French';
+const description =
+  'Travis French is a technical designer who builds gameplay systems, player tools, and pipelines in Unity. He worked on Horse Riding Classic (2,000+ copies, 98% positive), the Super Duper Siege demo (1,200+ downloads), and built the Gallivant item tool.';
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  bodyClass="home"
+  roleStyles
+  footerBackHref="#main"
+  footerBackLabel="Back to top ↑"
+>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Technical Design</p>
+        <h1>I eliminate <em>friction</em> and convert <em>assumptions</em> into <em>evidence.</em></h1>
+        <p class="hero-lede">I'm a force accelerator. I hunt for ways of making the pipeline go smoothly and replace speculation with evidence by building actionable prototypes desgined to test assumptions and make ideas tangible.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See design work
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v11m0 0-4-4m4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-outline-light" href="assets/travis-french-resume.pdf" download>Download résumé
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <p class="hero-note">Greater Seattle Area · Open to production, technical design, and DevEx roles.</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Travis French and a clip from the Super Duper Siege demo">
+        <div class="hero-blob" aria-hidden="true"></div>
+        <figure class="portrait-card">
+          <img src="assets/travis.jpg" alt="Travis French, smiling, in a blue shirt and tie." width="460" height="460">
+          <figcaption class="portrait-tag"><span>Travis French</span></figcaption>
+        </figure>
+        <HeroClipCard {...heroClips.technicalDesign} />
+      </div>
+    </div>
+  </section>
+
+  <ProofStrip items={proof.technicalDesign} />
+
+  <section class="section work" id="work">
+    <div class="wrap">
+      <SectionHead
+        eyebrow="Where it shows up"
+        title="Design work."
+        intro="Systems and tools, with the problem and the result shown. Each article takes about a minute."
+      />
+
+      <div class="system-grid">
+        {systemCards.technicalDesign.map((card) => (
+          <SystemCard
+            project={card.project}
+            title={card.title}
+            text={card.text}
+            linkHref={card.linkHref}
+            linkText={card.linkText}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section approach" id="approach">
+    <div class="wrap">
+      <SectionHead eyebrow="How I work" title="Three things I do in technical design." />
+
+      <div class="belief-grid">
+        {roleBeliefs.technicalDesign.map((belief) => (
+          <BeliefCard
+            number={belief.number}
+            title={belief.title}
+            text={belief.text}
+            linkHref={belief.linkHref}
+            linkText={belief.linkText}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section role-pages" aria-labelledby="other-roles">
+    <div class="wrap">
+      <SectionHead eyebrow="More roles" title="Other ways I serve" titleId="other-roles" />
+      <RoleList items={[roles.production, roles.devex]} />
+    </div>
+  </section>
+</BaseLayout>
