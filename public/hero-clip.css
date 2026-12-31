@@ -2,9 +2,9 @@
 
 .hero-clip-card {
   position: absolute;
-  right: -10px;
-  bottom: -6px;
-  width: min(250px, 62%);
+  right: -8px;
+  bottom: -42px;
+  width: min(202px, 53%);
   margin: 0;
   padding: 8px 8px 2px;
   border-radius: 16px;
@@ -18,11 +18,9 @@
 .hero-clip-card--sds,
 .hero-clip-card--hrc {
   z-index: 1;
-  width: min(202px, 53%);
 }
 
 .hero-clip-card--sds {
-  right: -8px;
   bottom: -22px;
 }
 
@@ -44,7 +42,7 @@
 .hero-clip-caption {
   display: block;
   padding: 9px 3px 0;
-  font-size: 0.95rem;
+  font-size: 0.84rem;
   font-weight: 700;
   line-height: 1.3;
 }
@@ -52,52 +50,36 @@
 .hero-clip-card .media-bar {
   margin-top: 2px;
   padding-inline: 2px;
+  gap: 4px 6px;
 }
 
 .hero-clip-card .clip-toggle {
   flex: none;
   min-height: 30px;
-  padding: 3px 10px;
+  padding: 3px 8px;
+  font-size: 0.7rem;
   white-space: nowrap;
 }
 
-.hero-clip-card--sds .media-bar,
-.hero-clip-card--hrc .media-bar {
-  gap: 4px 6px;
-}
-
-.hero-clip-card--sds .hero-clip-caption,
-.hero-clip-card--hrc .hero-clip-caption {
-  font-size: 0.84rem;
-}
-
-.hero-clip-card--sds .media-tag,
-.hero-clip-card--hrc .media-tag {
+.hero-clip-card .media-tag {
   font-size: 0.52rem;
   letter-spacing: 0.02em;
   white-space: nowrap;
 }
 
-.hero-clip-card--sds .clip-toggle,
-.hero-clip-card--hrc .clip-toggle {
-  padding: 3px 8px;
-  font-size: 0.7rem;
-}
-
 @media (max-width: 640px) {
-  .hero-clip-card {
-    right: -2px;
-    bottom: -8px;
-    width: 204px;
+  /* Role pages: the longer caption makes the card taller on small screens. */
+  .hero.role-hero {
+    padding-bottom: calc(clamp(64px, 8vw, 96px) + 30px);
   }
 
-  .hero-clip-card--sds,
-  .hero-clip-card--hrc {
+  .hero-clip-card {
+    right: -4px;
+    bottom: -58px;
     width: min(165px, 48%);
   }
 
   .hero-clip-card--sds {
-    right: -4px;
     bottom: -16px;
   }
 
@@ -107,30 +89,18 @@
   }
 
   .hero-clip-caption {
-    font-size: 0.82rem;
-  }
-
-  .hero-clip-card .media-tag {
-    font-size: 0.6rem;
-  }
-
-  .hero-clip-card--sds .hero-clip-caption,
-  .hero-clip-card--hrc .hero-clip-caption {
     font-size: 0.72rem;
   }
 
-  .hero-clip-card--sds .media-bar,
-  .hero-clip-card--hrc .media-bar {
-    flex-wrap: wrap;
-  }
-
-  .hero-clip-card--sds .media-tag,
-  .hero-clip-card--hrc .media-tag {
+  .hero-clip-card .media-tag {
     font-size: 0.46rem;
   }
 
-  .hero-clip-card--sds .clip-toggle,
-  .hero-clip-card--hrc .clip-toggle {
+  .hero-clip-card .media-bar {
+    flex-wrap: wrap;
+  }
+
+  .hero-clip-card .clip-toggle {
     padding: 2px 6px;
     font-size: 0.62rem;
   }
